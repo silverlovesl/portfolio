@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolios — Andy Xia</title>
+<link rel="icon" href="data:,">
+<style>
+  :root{
+    --bg:#04050a; --ink:#e8edf7; --ink-2:#9fadc4; --ink-3:#66748c;
+    --line:rgba(146,178,220,.16); --ice:#7dd3fc;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans","Noto Sans SC",sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{
+    margin:0; min-height:100vh; background:var(--bg); color:var(--ink);
+    font-family:var(--sans); display:flex; align-items:center;
+    padding:clamp(24px,8vw,120px);
+    background-image:radial-gradient(60% 50% at 80% 0%, rgba(125,211,252,.08), transparent 70%);
+  }
+  main{ width:100%; max-width:720px; margin:0 auto; }
+  .kicker{ font-family:var(--mono); font-size:12px; letter-spacing:.24em; text-transform:uppercase; color:var(--ink-3); }
+  h1{ margin:.4em 0 0; font-size:clamp(28px,5vw,44px); letter-spacing:-.02em; }
+  .sub{ margin:.5em 0 2.4em; color:var(--ink-2); font-size:15px; }
+  ul{ list-style:none; margin:0; padding:0; border-top:1px solid var(--line); }
+  li{ border-bottom:1px solid var(--line); }
+  a{
+    display:flex; gap:16px; align-items:baseline; justify-content:space-between;
+    padding:20px 4px; color:inherit; text-decoration:none;
+    transition:background .2s, padding .2s;
+  }
+  a:hover, a:focus-visible{ background:linear-gradient(90deg, rgba(125,211,252,.08), transparent); padding-left:12px; }
+  .t{ font-size:17px; }
+  .d{ font-family:var(--mono); font-size:12px; color:var(--ink-3); text-align:right; }
+  footer{ margin-top:28px; font-family:var(--mono); font-size:12px; color:var(--ink-3); }
+  @media (max-width:560px){ a{ flex-direction:column; gap:6px; } .d{ text-align:left; } }
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">Portfolios</p>
+  <h1>夏晔 Andy Xia</h1>
+  <p class="sub">交互式履历与作品集的入口。</p>
+  <ul>
+    <li><a href="./andy-xia/">
+      <span class="t">星海航线 · 3D 履历</span>
+      <span class="d">zh / en / ja · Three.js</span>
+    </a></li>
+  </ul>
+  <footer>新增作品集：建立子目录并在上面加一条链接</footer>
+</main>
+</body>
+</html>

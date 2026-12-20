@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#04050a">
+<meta name="description" content="夏晔（Andy Xia）的交互式履历：16 年软件工程，中国与日本两地。">
+<title>夏晔 Andy Xia — Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&family=JetBrains+Mono:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<header class="topbar">
+  <div class="brand">
+    <i class="sig" aria-hidden="true"></i>
+    <b>ANDY XIA</b>
+    <span>· 夏晔</span>
+  </div>
+  <nav class="topnav" id="nav" aria-label="Sections"></nav>
+  <div class="lang" id="lang" role="group"></div>
+</header>
+
+<nav class="rail" id="rail" aria-label="Chapters"></nav>
+
+<main>
+  <section class="hero" id="hero"></section>
+
+  <section class="sec" id="about"></section>
+
+  <div id="timeline-doc"></div>
+
+  <section class="sec" id="skills"></section>
+
+  <section class="sec" id="work"></section>
+
+  <section class="contact" id="contact">
+    <div id="contact-body"></div>
+  </section>
+</main>
+
+<script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+<script src="scene.js"></script>
+</body>
+</html>
