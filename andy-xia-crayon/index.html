@@ -20,20 +20,19 @@
   --ctrl:72px;
   --safe-b:env(safe-area-inset-bottom, 0px);
   --safe-t:env(safe-area-inset-top, 0px);
-  --hand:"Marker Felt","Chalkboard SE","HanziPen SC","Hannotate SC","Wawati SC","PingFang SC","Microsoft YaHei",sans-serif;
+  /* Display face is shared by all three languages so CJK names and headings
+     render in the same hand-drawn font no matter which UI language is active. */
+  --hand:"Marker Felt","Chalkboard SE","Segoe Print","Comic Sans MS","HanziPen SC","Hannotate SC","Wawati SC","Yuanti SC","Hiragino Maru Gothic ProN","Klee","PingFang SC","Yu Gothic","YouYuan","Microsoft YaHei",sans-serif;
   --body:"Chalkboard SE","Avenir Next","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
 }
 html[lang="zh-CN"]{
-  --hand:"Marker Felt","Chalkboard SE","HanziPen SC","Hannotate SC","Wawati SC","PingFang SC","Microsoft YaHei",sans-serif;
   --body:"Chalkboard SE","Avenir Next","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
 }
 html[lang="en"]{
-  --hand:"Marker Felt","Chalkboard SE","Segoe Print","Comic Sans MS",cursive;
-  --body:"Chalkboard SE","Avenir Next","Segoe UI",sans-serif;
+  --body:"Chalkboard SE","Avenir Next","Segoe UI","PingFang SC",sans-serif;
 }
 html[lang="ja"]{
-  --hand:"Marker Felt","Chalkboard SE","Hiragino Maru Gothic ProN","Klee","Yu Gothic",sans-serif;
-  --body:"Hiragino Maru Gothic ProN","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",sans-serif;
+  --body:"Hiragino Maru Gothic ProN","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo","PingFang SC",sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
 html,body{height:100%;margin:0}
