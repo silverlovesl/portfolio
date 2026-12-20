@@ -7,6 +7,7 @@
 | 路径 | 说明 |
 | --- | --- |
 | `andy-xia/` | 星海航线 · 3D 交互履历（中 / 英 / 日），入口 `andy-xia/index.html` |
+| `andy-xia-crayon/` | 蜡笔时间线 · 手绘风横滑履历（中 / 英 / 日），入口 `andy-xia-crayon/index.html` |
 | `index.html` | 落地页，列出所有作品集 |
 | `.nojekyll` | 关闭 Jekyll，HTML/JS/CSS 不被 Liquid 处理 |
 
@@ -17,6 +18,7 @@
 
 - 落地页 `https://silverlovesl.github.io/portfolio/`
 - 单个作品集 `https://silverlovesl.github.io/portfolio/andy-xia/`
+- 蜡笔时间线 `https://silverlovesl.github.io/portfolio/andy-xia-crayon/`
 
 ## 新增一个作品集
 

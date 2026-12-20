@@ -1,0 +1,1694 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>夏晔 Andy Xia · 蜡笔时间线履历</title>
+<meta name="description" id="metaDesc" content="夏晔 Andy Xia 的蜡笔手绘风横滑时间线履历：从商务日语毕业到 Nike 供应链 AI 工程师，支持中文、English、日本語。">
+<meta name="theme-color" content="#FAF1DC">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FAF1DC'/%3E%3Cpath d='M12 46l4-13L40 9l10 10-24 24-14 3z' fill='%23F06449' stroke='%232C2A44' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpath d='M36 14l10 10' stroke='%232C2A44' stroke-width='3.5'/%3E%3C/svg%3E">
+<style>
+:root{
+  --paper:#FAF1DC;
+  --paper-2:#FFFCF3;
+  --ink:#2C2A44;
+  --ink-2:#55506D;
+  --muted:#6B6584;
+  --line:rgba(44,42,68,.22);
+  --accent:#F06449;
+  --top:62px;
+  --ctrl:72px;
+  --safe-b:env(safe-area-inset-bottom, 0px);
+  --safe-t:env(safe-area-inset-top, 0px);
+  --hand:"Marker Felt","Chalkboard SE","HanziPen SC","Hannotate SC","Wawati SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --body:"Chalkboard SE","Avenir Next","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+}
+html[lang="zh-CN"]{
+  --hand:"Marker Felt","Chalkboard SE","HanziPen SC","Hannotate SC","Wawati SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --body:"Chalkboard SE","Avenir Next","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+}
+html[lang="en"]{
+  --hand:"Marker Felt","Chalkboard SE","Segoe Print","Comic Sans MS",cursive;
+  --body:"Chalkboard SE","Avenir Next","Segoe UI",sans-serif;
+}
+html[lang="ja"]{
+  --hand:"Marker Felt","Chalkboard SE","Hiragino Maru Gothic ProN","Klee","Yu Gothic",sans-serif;
+  --body:"Hiragino Maru Gothic ProN","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{
+  position:relative;height:100vh;height:100dvh;overflow:hidden;color:var(--ink);font-family:var(--body);
+  background:
+    radial-gradient(900px 520px at 8% -8%, rgba(245,194,66,.24), transparent 62%),
+    radial-gradient(820px 520px at 102% 108%, rgba(62,151,204,.2), transparent 62%),
+    radial-gradient(520px 380px at 50% 46%, rgba(240,100,73,.07), transparent 70%),
+    var(--paper);
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+button{font:inherit;color:inherit}
+a{color:inherit}
+ul{list-style:none}
+img,svg{display:block}
+::selection{background:color-mix(in srgb, var(--accent) 45%, transparent)}
+:focus-visible{outline:3px dashed var(--ink);outline-offset:3px}
+.filters{position:absolute;width:0;height:0;overflow:hidden}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* paper grain */
+.paper-grain{
+  position:fixed;inset:0;z-index:80;pointer-events:none;opacity:.55;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.2'/%3E%3C/svg%3E");
+}
+
+/* top bar */
+.topbar{
+  position:absolute;top:0;left:0;right:0;z-index:50;height:calc(var(--top) + var(--safe-t));
+  padding:var(--safe-t) clamp(12px,3vw,32px) 0;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+}
+.topbar::before{
+  content:"";position:absolute;inset:0 0 -26px;z-index:-1;pointer-events:none;
+  background:linear-gradient(to bottom, var(--paper) 24%, color-mix(in srgb, var(--paper) 82%, transparent) 62%, transparent);
+}
+.brand{
+  appearance:none;background:transparent;border:0;padding:0;margin:0;cursor:pointer;
+  display:inline-flex;align-items:center;gap:8px;min-width:0;text-align:left;
+}
+.brand svg.pencil{width:24px;height:24px;color:var(--accent);flex:none;transform:rotate(-6deg);transition:color .35s}
+.brand-txt{display:flex;flex-direction:column;line-height:1.05;min-width:0}
+.brand-name{font-family:var(--hand);font-weight:700;font-size:clamp(14px,1.8vw,18px);letter-spacing:.02em;white-space:nowrap}
+.brand-sub{font-family:var(--hand);font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:2px;white-space:nowrap}
+.lang-switch{
+  display:flex;align-items:center;gap:2px;flex:none;padding:3px;
+  background:var(--paper-2);border:2.5px solid var(--ink);border-radius:999px;box-shadow:3px 3px 0 var(--ink);
+}
+.lang-switch button{
+  appearance:none;border:0;background:transparent;border-radius:999px;cursor:pointer;
+  font-family:var(--hand);font-weight:700;font-size:12.5px;line-height:1.2;color:var(--ink-2);
+  padding:5px 11px;transition:background .2s,color .2s,transform .15s;
+}
+.lang-switch button:hover{color:var(--ink);transform:translateY(-1px)}
+.lang-switch button[aria-pressed="true"]{background:var(--ink);color:var(--paper-2);box-shadow:1.5px 1.5px 0 var(--accent)}
+.lang-switch .short{display:none}
+
+/* horizontal scroller */
+.scroller{
+  position:absolute;inset:0;display:flex;align-items:stretch;
+  padding-top:calc(var(--top) + var(--safe-t));
+  padding-bottom:calc(var(--ctrl) + var(--safe-b));
+  overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;
+  scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;cursor:grab;
+  -webkit-overflow-scrolling:touch;
+}
+.scroller::-webkit-scrollbar{display:none}
+.scroller.dragging{cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto}
+.scroller.dragging, .scroller.dragging *{user-select:none}
+.scroller:focus{outline:none}
+.scroller:focus-visible{outline:3px dashed var(--ink);outline-offset:-6px}
+
+.panel{
+  position:relative;flex:0 0 100%;width:100%;min-width:0;align-self:stretch;overflow:hidden;
+  display:flex;flex-direction:column;
+  padding:10px clamp(14px,4.5vw,56px) 6px;
+  scroll-snap-align:center;scroll-snap-stop:always;
+}
+.panel::before{
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(55% 48% at 88% 6%, color-mix(in srgb, var(--accent) 17%, transparent), transparent 72%),
+    radial-gradient(46% 42% at 4% 96%, color-mix(in srgb, var(--accent) 9%, transparent), transparent 70%);
+}
+.panel > *{position:relative;z-index:1}
+
+/* station */
+.station{
+  position:relative;flex:none;width:100%;max-width:720px;margin:0 auto;
+  display:flex;align-items:center;gap:10px;min-height:44px;
+}
+.station::before{
+  content:"";position:absolute;left:-100vw;right:-100vw;top:50%;height:4px;transform:translateY(-50%);
+  background-image:repeating-linear-gradient(90deg, var(--ink) 0 14px, transparent 14px 26px);
+  opacity:.32;z-index:-1;border-radius:2px;
+}
+.year-badge{
+  font-family:var(--hand);font-weight:700;font-size:clamp(13.5px,1.7vw,17px);letter-spacing:.04em;line-height:1.15;
+  color:var(--ink);background:var(--accent);border:2.5px solid var(--ink);border-radius:999px;
+  padding:6px 15px;box-shadow:3px 3px 0 var(--ink);transform:rotate(-2deg);white-space:nowrap;font-variant-numeric:tabular-nums;
+}
+.station-icon{
+  flex:none;width:36px;height:36px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
+  background:var(--paper-2);border:2px dashed var(--ink);transform:rotate(-6deg);
+}
+.station-icon svg{width:25px;height:25px}
+.era-sticker{
+  font-family:var(--hand);font-weight:700;font-size:clamp(11.5px,1.4vw,13.5px);letter-spacing:.06em;line-height:1.2;
+  color:var(--ink);background:var(--paper-2);border:2px solid var(--ink);border-radius:8px;
+  padding:4px 10px;transform:rotate(1.2deg);white-space:nowrap;box-shadow:2px 2px 0 color-mix(in srgb, var(--ink) 22%, transparent);
+}
+
+/* panel body */
+.panel-body{
+  flex:1;min-height:0;display:flex;flex-direction:column;overflow-y:auto;overflow-x:hidden;
+  overscroll-behavior:contain;padding:6px 10px 14px;margin:-2px -10px 0;
+  scrollbar-width:thin;scrollbar-color:color-mix(in srgb, var(--ink) 28%, transparent) transparent;
+}
+.panel-body::-webkit-scrollbar{width:6px}
+.panel-body::-webkit-scrollbar-thumb{background:color-mix(in srgb, var(--ink) 26%, transparent);border-radius:99px}
+.panel-content{width:100%;max-width:720px;margin:auto;padding-top:20px;position:relative}
+
+/* card */
+.card-wrap{position:relative;transform:rotate(-.55deg)}
+.panel:nth-child(even) .card-wrap{transform:rotate(.45deg)}
+.card{
+  position:relative;background:var(--paper-2);border-radius:22px;
+  padding:clamp(25px,3vw,34px) clamp(20px,2.8vw,30px) clamp(20px,2.8vw,30px);
+  box-shadow:5px 6px 0 color-mix(in srgb, var(--ink) 15%, transparent), 9px 11px 0 color-mix(in srgb, var(--accent) 88%, var(--paper) 12%);
+}
+.card::before{
+  content:"";position:absolute;inset:-1.5px;border:3px solid var(--ink);border-radius:24px;
+  filter:url(#rough);pointer-events:none;z-index:2;
+}
+.tape{
+  position:absolute;top:-13px;left:50%;width:88px;height:24px;z-index:3;pointer-events:none;
+  transform:translateX(-50%) rotate(-2deg);
+  background-color:color-mix(in srgb, var(--accent) 74%, var(--paper-2));
+  background-image:repeating-linear-gradient(45deg, rgba(255,255,255,.36) 0 4px, transparent 4px 8px);
+  border-left:2px dashed rgba(44,42,68,.28);border-right:2px dashed rgba(44,42,68,.28);
+  clip-path:polygon(0 12%, 4% 0, 96% 6%, 100% 0, 97% 88%, 100% 100%, 5% 94%, 0 100%, 3% 50%);
+}
+.stamp{
+  position:absolute;top:-17px;right:16px;z-index:4;max-width:74%;text-align:center;
+  font-family:var(--hand);font-weight:700;font-size:clamp(11.5px,1.5vw,14px);line-height:1.15;letter-spacing:.03em;
+  color:var(--ink);background:var(--paper-2);border:2.5px solid var(--ink);border-radius:12px;
+  padding:5px 10px;transform:rotate(5deg);
+  box-shadow:3px 3px 0 var(--accent);
+}
+.stamp::after{content:"";position:absolute;inset:2.5px;border:1px dashed currentColor;border-radius:8px;opacity:.55;pointer-events:none}
+
+.card-top{
+  display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin-bottom:8px;
+  font-family:var(--hand);font-weight:700;font-size:13px;color:var(--ink-2);letter-spacing:.015em;
+}
+.card-top .org{color:var(--ink)}
+.card-top .period{display:inline-flex;align-items:center;gap:6px;font-variant-numeric:tabular-nums}
+.card-top .period::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);border:1.5px solid var(--ink);display:inline-block;flex:none}
+.card-title{
+  font-family:var(--hand);font-weight:700;font-size:clamp(22px,3.1vw,32px);line-height:1.22;letter-spacing:.01em;
+  margin:0 0 10px;color:var(--ink);text-wrap:balance;
+}
+.card-title span{
+  background:linear-gradient(transparent 64%, color-mix(in srgb, var(--accent) 46%, transparent) 64%, color-mix(in srgb, var(--accent) 46%, transparent) 92%, transparent 92%);
+  padding:0 2px;
+}
+.role-row{margin-bottom:12px}
+.role-pill{
+  display:inline-block;font-family:var(--hand);font-weight:700;font-size:12.5px;line-height:1.3;color:var(--ink);
+  border:2px solid var(--ink);border-radius:8px;padding:3px 9px;transform:rotate(-.6deg);
+  background:color-mix(in srgb, var(--accent) 20%, var(--paper-2));
+}
+.stat{
+  display:inline-flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin:0 0 12px;padding:8px 14px;
+  border:2.5px dashed var(--ink);border-radius:14px;transform:rotate(-.5deg);
+  background:color-mix(in srgb, var(--accent) 16%, var(--paper-2));
+}
+.stat-big{
+  font-family:var(--hand);font-weight:700;font-size:clamp(26px,3.6vw,38px);line-height:1.05;letter-spacing:.01em;
+  font-variant-numeric:tabular-nums;color:var(--ink);padding:0 3px;
+  background:linear-gradient(transparent 58%, color-mix(in srgb, var(--accent) 62%, transparent) 58%);
+}
+.stat-label{font-family:var(--hand);font-weight:700;font-size:12.5px;line-height:1.3;color:var(--ink-2)}
+.story{font-size:clamp(14.5px,1.6vw,16.5px);line-height:1.72;color:var(--ink-2);margin:0 0 12px;overflow-wrap:break-word}
+.bullets{display:flex;flex-direction:column;gap:6px;margin:0 0 16px;padding:0}
+.bullets li{
+  position:relative;padding-left:22px;font-size:clamp(13.5px,1.5vw,15.5px);line-height:1.58;color:var(--ink);
+  overflow-wrap:break-word;
+}
+.bullets li::before{
+  content:"";position:absolute;left:3px;top:.5em;width:10px;height:10px;background:var(--accent);
+  border:2px solid var(--ink);border-radius:60% 40% 55% 45% / 50% 55% 45% 50%;transform:rotate(-12deg);
+}
+.clients{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 14px}
+.client{
+  font-family:var(--hand);font-weight:700;font-size:11.5px;letter-spacing:.04em;line-height:1.25;color:var(--ink);
+  padding:3px 8px;border:2px solid var(--ink);border-radius:6px;background:var(--paper-2);transform:rotate(-1deg);
+}
+.client:nth-child(even){transform:rotate(1deg);background:color-mix(in srgb, var(--accent) 22%, var(--paper-2))}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin:2px 0 0;padding:0}
+.tags li{
+  font-family:var(--hand);font-weight:700;font-size:12.5px;line-height:1.25;color:var(--ink);
+  padding:4px 10px;border:2px solid var(--ink);border-radius:999px;background-color:var(--paper-2);
+  background-image:repeating-linear-gradient(-45deg, transparent 0 5px, color-mix(in srgb, var(--accent) 32%, transparent) 5px 7px);
+  transform:rotate(-.7deg);
+}
+.tags li:nth-child(3n){transform:rotate(.8deg)}
+.side-quest{
+  position:relative;margin-top:16px;padding:11px 13px 12px;border:2.5px dashed var(--ink);border-radius:14px;
+  background:color-mix(in srgb, var(--accent) 12%, var(--paper-2));transform:rotate(.45deg);
+  box-shadow:3px 4px 0 color-mix(in srgb, var(--ink) 13%, transparent);
+}
+.sq-label{
+  display:inline-block;font-family:var(--hand);font-weight:700;font-size:11px;letter-spacing:.07em;line-height:1.2;
+  color:var(--paper-2);background:var(--ink);padding:3px 8px;border-radius:6px;margin-bottom:7px;transform:rotate(-1deg);
+}
+.sq-title{font-family:var(--hand);font-weight:700;font-size:15px;line-height:1.3;margin:0 0 2px;color:var(--ink)}
+.sq-period{font-family:var(--hand);font-weight:700;font-size:11.5px;color:var(--muted);margin:0 0 5px;font-variant-numeric:tabular-nums}
+.sq-text{font-size:13px;line-height:1.62;color:var(--ink-2);margin:0}
+
+/* big side doodles */
+.panel-doodle{
+  position:absolute;z-index:0;right:3vw;top:50%;width:min(17vw,210px);
+  transform:translateY(-62%) rotate(4deg);color:var(--ink);opacity:.9;pointer-events:none;display:none;
+}
+.panel-doodle svg{width:100%;height:auto}
+@media (min-width:1220px){.panel-doodle{display:block}}
+
+/* hero */
+.hero{justify-content:center}
+.hero .panel-body{overflow-y:auto;padding:6px 10px 10px}
+.hero-inner{
+  position:relative;width:100%;max-width:900px;margin:auto;z-index:1;
+  padding:8px 0 clamp(126px,16vh,160px);
+}
+.hero-content{position:relative;z-index:1}
+.hero-globe{
+  display:none;position:absolute;top:40%;right:-90px;width:clamp(190px,16.5vw,234px);
+  transform:translateY(-50%) rotate(3deg);z-index:0;pointer-events:none;
+}
+.hero-globe svg{width:100%;height:auto}
+@media (min-width:1120px){
+  .hero-globe{display:block}
+}
+.hero-sun{position:absolute;top:-10px;right:0;width:clamp(62px,8vw,104px);transform:rotate(6deg);z-index:2;pointer-events:none}
+.hero-sun svg{width:100%;height:auto}
+.hero-plane{position:absolute;top:-2px;right:clamp(86px,12vw,150px);width:clamp(84px,11vw,140px);z-index:2;pointer-events:none;animation:floaty 6.5s ease-in-out infinite}
+.hero-plane svg{width:100%;height:auto}
+@keyframes floaty{0%,100%{transform:rotate(-3deg) translateY(0)}50%{transform:rotate(-1deg) translateY(-7px)}}
+.hero-eyebrow{
+  display:inline-block;font-family:var(--hand);font-weight:700;font-size:clamp(11.5px,1.5vw,14px);letter-spacing:.1em;line-height:1.3;
+  color:var(--ink);background:var(--paper-2);border:2px solid var(--ink);border-radius:999px;padding:5px 12px;
+  box-shadow:3px 3px 0 var(--ink);transform:rotate(-1.2deg);margin:0 0 14px;
+}
+.hero-title{position:relative;padding-right:clamp(58px,13vw,150px);z-index:3}
+.hero-name{
+  font-family:var(--hand);font-weight:700;font-size:clamp(50px,8.4vw,94px);line-height:1.04;letter-spacing:.01em;
+  margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 18px;color:var(--ink);
+}
+.hero-name .cn{text-shadow:4px 4px 0 color-mix(in srgb, var(--accent) 58%, transparent)}
+.hero-name .en{font-size:.43em;color:var(--accent);letter-spacing:.02em;transform:rotate(-1.2deg);white-space:nowrap}
+.hero-role{font-family:var(--hand);font-weight:700;font-size:clamp(13.5px,1.9vw,19px);line-height:1.5;color:var(--ink);margin:12px 0 0}
+.hero-lead{font-size:clamp(14px,1.75vw,17.5px);line-height:1.75;color:var(--ink-2);max-width:42em;margin:12px 0 18px;overflow-wrap:break-word}
+.hero-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.6vw,16px);margin:0 0 18px;padding:0;max-width:660px}
+.hero-stats li{
+  --c:#F06449;background:var(--paper-2);border:2.5px solid var(--ink);border-radius:14px;
+  padding:clamp(8px,1.35vw,13px) clamp(8px,1.4vw,14px);
+  box-shadow:4px 5px 0 color-mix(in srgb, var(--c) 72%, var(--ink) 12%);transform:rotate(-1.4deg);
+}
+.hero-stats li:nth-child(even){transform:rotate(1.1deg)}
+.hero-stats .v{
+  display:block;width:fit-content;font-family:var(--hand);font-weight:700;font-size:clamp(19px,2.7vw,29px);line-height:1.15;
+  color:var(--ink);font-variant-numeric:tabular-nums;padding:0 2px;
+  background:linear-gradient(transparent 60%, color-mix(in srgb, var(--c) 58%, transparent) 60%);
+}
+.hero-stats .l{display:block;font-size:clamp(10.5px,1.2vw,12.5px);line-height:1.35;color:var(--ink-2);margin-top:4px}
+.hero-chips{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 20px;padding:0}
+.hero-chips li{
+  font-family:var(--hand);font-weight:700;font-size:12px;line-height:1.25;color:var(--ink);
+  padding:4px 10px;border:2px solid var(--ink);border-radius:999px;background:var(--paper-2);transform:rotate(-.8deg);
+  box-shadow:2px 2px 0 color-mix(in srgb, var(--ink) 18%, transparent);
+}
+.hero-chips li:nth-child(even){transform:rotate(.8deg);background:color-mix(in srgb, var(--accent) 18%, var(--paper-2))}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.swipe-note{display:inline-flex;align-items:center;gap:7px;font-family:var(--hand);font-weight:700;font-size:12.5px;line-height:1.35;color:var(--ink-2)}
+.swipe-note svg{width:22px;height:16px;flex:none;color:var(--accent)}
+.skyline{position:absolute;left:50%;bottom:-6px;width:100%;max-width:680px;height:auto;transform:translateX(-50%);z-index:0;opacity:.92;pointer-events:none}
+.skyline svg{width:100%;height:auto}
+
+/* buttons */
+.btn-crayon{
+  appearance:none;display:inline-flex;align-items:center;gap:8px;cursor:pointer;text-decoration:none;
+  font-family:var(--hand);font-weight:700;font-size:clamp(13.5px,1.6vw,15.5px);line-height:1.2;color:var(--ink);
+  padding:10px 19px;border:2.5px solid var(--ink);border-radius:999px;background-color:var(--accent);
+  background-image:repeating-linear-gradient(-45deg, rgba(255,255,255,.24) 0 6px, transparent 6px 12px);
+  box-shadow:4px 4px 0 var(--ink);transform:rotate(-.8deg);transition:transform .15s, box-shadow .15s;
+}
+.btn-crayon svg{width:17px;height:17px;flex:none}
+.btn-crayon:hover{transform:translate(-1px,-1px) rotate(-.8deg);box-shadow:5px 5px 0 var(--ink)}
+.btn-crayon:active{transform:translate(2px,2px) rotate(-2deg);box-shadow:1px 1px 0 var(--ink)}
+.btn-ghost{
+  appearance:none;cursor:pointer;font-family:var(--hand);font-weight:700;font-size:12.5px;line-height:1.2;color:var(--ink);
+  background:var(--paper-2);border:2.5px solid var(--ink);border-radius:999px;padding:8px 14px;
+  box-shadow:3px 3px 0 var(--ink);transition:transform .15s, box-shadow .15s;
+}
+.btn-ghost:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
+.btn-ghost:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+
+/* finale */
+.finale-wrap{max-width:760px;padding-top:14px}
+.finale-head h2{
+  font-family:var(--hand);font-weight:700;font-size:clamp(25px,3.8vw,40px);line-height:1.16;letter-spacing:.01em;
+  margin:4px 0 8px;color:var(--ink);text-wrap:balance;
+}
+.finale-head .lede{font-size:clamp(14px,1.7vw,16.5px);line-height:1.65;color:var(--ink-2);margin:0 0 16px;max-width:46em}
+.finale-wrap .card{transform:rotate(-.4deg)}
+.finale-panel-2 .finale-wrap .card{transform:rotate(.35deg)}
+.mini-card{padding:clamp(20px,2.6vw,28px) !important}
+.finale-card-title{display:flex;align-items:center;gap:8px;font-family:var(--hand);font-weight:700;font-size:15.5px;line-height:1.25;margin:0 0 10px;color:var(--ink)}
+.finale-card-title::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--accent);border:2px solid var(--ink);flex:none;transform:rotate(-8deg)}
+.finale-card-title + .langs{margin-bottom:0}
+.skills-group{display:grid;grid-template-columns:112px 1fr;gap:6px 10px;align-items:start;padding:8px 0;border-bottom:2px dashed var(--line)}
+.skills-group:first-of-type{padding-top:0}
+.skills-group:last-child{border-bottom:0;padding-bottom:0}
+.skills-group h4{margin:3px 0 0;font-family:var(--hand);font-weight:700;font-size:13px;line-height:1.35;color:var(--ink);letter-spacing:.02em}
+.skills-group .tags{gap:5px;margin:0}
+.skills-group .tags li{font-size:11.5px;padding:3px 8px}
+.langs{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 16px;padding:0}
+.langs-block{margin-top:14px;padding-top:14px;border-top:2px dashed var(--line)}
+.langs li{
+  display:flex;flex-direction:column;gap:1px;font-family:var(--hand);font-weight:700;font-size:12.5px;line-height:1.25;color:var(--ink);
+  border:2px solid var(--ink);border-radius:10px;padding:5px 9px;transform:rotate(-.6deg);
+  background:color-mix(in srgb, var(--accent) 16%, var(--paper-2));
+}
+.langs li:nth-child(even){transform:rotate(.8deg)}
+.langs .lvl{font-family:var(--body);font-weight:400;font-size:10.5px;color:var(--ink-2)}
+.contacts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px;margin:0 0 16px;padding:0}
+.contacts li{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 8px;font-size:13.5px;line-height:1.45;min-width:0}
+.contacts .lbl{font-family:var(--hand);font-weight:700;font-size:11px;letter-spacing:.04em;color:var(--ink-2);min-width:52px}
+.contacts .val, .contacts a{font-weight:700;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+.contacts a{border-bottom:2px dashed color-mix(in srgb, var(--accent) 72%, var(--ink))}
+.contacts a:hover{border-bottom-style:solid}
+.roles-line{
+  font-size:12px;line-height:1.55;color:var(--ink-2);margin:0 0 14px;padding:8px 10px;
+  border:2px dashed var(--ink);border-radius:10px;background:color-mix(in srgb, var(--accent) 10%, var(--paper-2));
+}
+.roles-line b{font-family:var(--hand);color:var(--ink);margin-right:4px}
+.finale-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.outro{font-family:var(--hand);font-weight:700;font-size:14px;line-height:1.5;color:var(--ink-2);margin:16px 0 2px;text-align:center}
+
+/* scroll cue for panels with vertical overflow */
+.scroll-cue{
+  display:none;position:absolute;left:50%;bottom:6px;transform:translateX(-50%);z-index:6;pointer-events:none;
+  align-items:center;gap:5px;padding:4px 11px;border-radius:999px;
+  font-family:var(--hand);font-weight:700;font-size:11.5px;line-height:1.25;white-space:nowrap;
+  color:var(--paper-2);background:var(--ink);box-shadow:2px 2px 0 var(--accent);
+  animation:cueBob 1.8s ease-in-out infinite;
+}
+.scroll-cue svg{width:12px;height:12px}
+.panel.is-scrollable .panel-body{padding-bottom:40px}
+.panel.is-scrollable:not(.at-end) .panel-body{
+  -webkit-mask-image:linear-gradient(to bottom, #000 calc(100% - 46px), rgba(0,0,0,.18) 100%);
+  mask-image:linear-gradient(to bottom, #000 calc(100% - 46px), rgba(0,0,0,.18) 100%);
+}
+.panel.is-scrollable:not(.at-end) .scroll-cue{display:inline-flex}
+@keyframes cueBob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,3px)}}
+
+/* bottom controls */
+.controls{
+  position:absolute;left:0;right:0;bottom:0;z-index:50;
+  height:calc(var(--ctrl) + var(--safe-b));padding:6px clamp(12px,3vw,32px) calc(8px + var(--safe-b));
+}
+.controls::before{
+  content:"";position:absolute;inset:-26px 0 0;z-index:-1;pointer-events:none;
+  background:linear-gradient(to top, var(--paper) 34%, color-mix(in srgb, var(--paper) 80%, transparent) 68%, transparent);
+}
+.controls-inner{display:flex;align-items:center;gap:clamp(6px,1.6vw,14px);max-width:980px;height:100%;margin:0 auto}
+.nav-btn{
+  appearance:none;flex:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;height:42px;padding:0 12px;
+  font-family:var(--hand);font-weight:700;font-size:13px;line-height:1.2;color:var(--ink);cursor:pointer;
+  background:var(--paper-2);border:2.5px solid var(--ink);border-radius:999px;box-shadow:3px 3px 0 var(--ink);
+  transition:transform .15s, box-shadow .15s, opacity .2s;
+}
+.nav-btn svg{width:18px;height:18px;flex:none}
+.nav-btn:hover:not(:disabled){transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
+.nav-btn:active:not(:disabled){transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.nav-btn:disabled{opacity:.42;cursor:default;box-shadow:2px 2px 0 color-mix(in srgb, var(--ink) 45%, transparent)}
+.route-wrap{position:relative;flex:1;min-width:0;height:48px;display:flex;align-items:center}
+.route-track{
+  position:absolute;top:50%;height:4px;transform:translateY(-50%);border-radius:2px;
+  left:calc(100% / (var(--n) * 2));right:calc(100% / (var(--n) * 2));
+  background-image:repeating-linear-gradient(90deg, color-mix(in srgb, var(--ink) 30%, transparent) 0 6px, transparent 6px 12px);
+  overflow:hidden;
+}
+.route-fill{height:100%;width:0;background:var(--accent);border-radius:2px;transition:width .3s ease, background .35s ease}
+.route-dots{position:relative;display:flex;align-items:center;width:100%;height:100%}
+.dot{
+  appearance:none;border:0;background:transparent;cursor:pointer;flex:1;min-width:0;height:44px;padding:0;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border-radius:10px;
+}
+.dot i{display:block;width:10px;height:10px;border-radius:50%;background:var(--paper);border:2px solid var(--ink);transform:rotate(-8deg);transition:transform .25s, background .25s, width .25s, height .25s}
+.dot:hover i{transform:scale(1.25) rotate(0)}
+.dot[aria-current="true"] i{background:var(--accent);width:15px;height:15px;transform:rotate(0);box-shadow:2px 2px 0 var(--ink)}
+.dot-label{display:none;font-family:var(--hand);font-weight:700;font-size:10.5px;line-height:1;color:var(--ink-2);white-space:nowrap;pointer-events:none;letter-spacing:.01em;opacity:.88}
+.dot[aria-current="true"] .dot-label{color:var(--ink);opacity:1}
+.counter{flex:none;display:flex;align-items:baseline;gap:2px;font-family:var(--hand);font-weight:700;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.counter #curNum{font-size:15px;color:var(--ink)}
+.noscript{position:absolute;inset:0;z-index:99;display:flex;align-items:center;justify-content:center;padding:24px;background:var(--paper);font-family:var(--hand);font-weight:700;text-align:center;line-height:1.6}
+
+/* responsive */
+@media (max-width:860px){
+  .nav-label{display:none}
+  .nav-btn{width:40px;height:40px;padding:0}
+  .counter{display:none}
+}
+@media (min-width:900px){
+  .dot-label{display:block}
+  .route-wrap{height:52px}
+}
+@media (max-width:760px){
+  :root{--top:56px;--ctrl:62px}
+  .brand-sub{display:none}
+  .lang-switch button{padding:5px 10px}
+  .panel{padding:8px clamp(12px,4vw,24px) 4px}
+  .panel-content{padding-top:18px}
+  .hero{padding-top:0}
+  .hero-inner{padding:4px 0 clamp(76px,12vh,100px)}
+  .hero-title{padding-right:56px}
+  .hero-sun{width:58px;top:-16px;right:-2px}
+  .hero-plane{display:none}
+  .hero-name{font-size:clamp(44px,13.5vw,64px);gap:2px 12px}
+  .hero-lead{margin:10px 0 12px}
+  .hero-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:12px}
+  .hero-chips{display:none}
+  .hero-actions{gap:10px}
+  .card-title{font-size:clamp(20px,5.4vw,26px)}
+  .story{line-height:1.66}
+  .skyline{opacity:.85;max-width:100%}
+  .finale-head h2{font-size:clamp(23px,6vw,30px)}
+}
+@media (max-width:640px){
+  .lang-switch .full{display:none}
+  .lang-switch .short{display:inline}
+  .contacts{grid-template-columns:1fr;gap:7px}
+  .station-icon{width:31px;height:31px}
+  .station-icon svg{width:21px;height:21px}
+  .year-badge{padding:5px 12px}
+  .era-sticker{padding:3px 8px}
+  .skills-group{grid-template-columns:88px 1fr;gap:5px 8px;padding:7px 0}
+  .skills-group h4{font-size:12.5px;margin-top:2px}
+  .skills-group .tags li{font-size:11px;padding:3px 7px}
+  .finale-head h2{font-size:clamp(22px,5.8vw,28px)}
+  .finale-head .lede{margin-bottom:12px}
+  .mini-card{padding:18px 15px 16px !important}
+  .scroll-cue{font-size:11px;padding:3px 9px}
+}
+@media (max-width:400px){
+  .card{padding:22px 14px 18px}
+  .stamp{right:10px;font-size:11px;padding:4px 7px}
+  .station-icon{display:none}
+  .hero-stats .v{font-size:19px}
+}
+@media (max-height:780px) and (min-width:761px){
+  .hero-name{font-size:clamp(44px, min(8.4vw, 10.6vh), 94px)}
+  .hero-eyebrow{margin-bottom:10px}
+  .hero-role{margin-top:8px}
+  .hero-lead{margin:10px 0 12px}
+  .hero-stats{margin-bottom:14px}
+  .hero-chips{margin-bottom:14px}
+  .hero-inner{padding-bottom:118px}
+  .skyline{max-width:640px}
+}
+@media (max-height:560px) and (min-width:761px){
+  .hero-inner{padding-bottom:56px}
+  .hero-lead{margin:8px 0 10px}
+  .hero-stats{margin-bottom:10px}
+  .skyline{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+  .hero-plane{animation:none}
+}
+</style>
+</head>
+<body>
+<svg class="filters" aria-hidden="true" focusable="false" width="0" height="0">
+  <defs>
+    <filter id="rough" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.036" numOctaves="2" seed="4" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.4" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="crayon" x="-12%" y="-12%" width="124%" height="124%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.028 0.044" numOctaves="2" seed="9" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="4.6" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+</svg>
+<div class="paper-grain" aria-hidden="true"></div>
+
+<header class="topbar">
+  <button class="brand" id="brand" type="button" data-action="back"></button>
+  <nav class="lang-switch" id="langSwitch" aria-label="Language"></nav>
+</header>
+
+<main class="scroller" id="scroller" tabindex="0" role="region"></main>
+
+<footer class="controls" id="controls"></footer>
+
+<noscript><div class="noscript">这个蜡笔时间线需要 JavaScript 才能横向展开。<br>This crayon timeline needs JavaScript to scroll.<br>このクレヨン・タイムラインの表示には JavaScript が必要です。</div></noscript>
+
+<script>
+(function(){
+  'use strict';
+
+  var STORE_KEY = 'andy-crayon-lang-v1';
+  var LANGS = ['zh', 'en', 'ja'];
+  var LANG_META = {
+    zh: { full: '中文', short: '中' },
+    en: { full: 'English', short: 'EN' },
+    ja: { full: '日本語', short: '日' }
+  };
+
+  var ICON = {
+    pencil: '<svg class="pencil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.2-5.2L16.4 3.6l4 4L9.2 18.8 4 20z"/><path d="M14.2 5.8l4 4M5.2 14.8l4 4"/></svg>',
+    arrowLeft: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5.5L7.5 12l6.5 6.5"/></svg>',
+    arrowRight: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 5.5L16.5 12 10 18.5"/></svg>',
+    swipe: '<svg viewBox="0 0 24 16" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18M7 4L3 8l4 4M17 4l4 4-4 4"/></svg>',
+    mail: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="3"/><path d="M4.5 8l7.5 5.5L19.5 8"/></svg>',
+    chevronDown: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>'
+  };
+
+  var SUN_SVG = '<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g filter="url(#crayon)"><circle cx="60" cy="60" r="23" style="fill:#F5C242"/><path d="M60 8v15M60 97v15M8 60h15M97 60h15M23 23l11 11M86 86l11 11M97 23L86 34M34 86L23 97"/></g></svg>';
+
+  var DOODLE_PATHS = {
+    books: ''
+      + '<rect x="30" y="104" width="140" height="32" rx="7" style="fill:var(--accent)"/>'
+      + '<path d="M52 104v32M62 120h96"/>'
+      + '<rect x="50" y="70" width="118" height="32" rx="7" style="fill:var(--paper-2)"/>'
+      + '<path d="M70 70v32M80 86h74"/>'
+      + '<path d="M64 14h72a16 16 0 0 1 16 16v10a16 16 0 0 1-16 16H92l-16 14 3-14H64a16 16 0 0 1-16-16V30a16 16 0 0 1 16-16z" style="fill:var(--paper-2)"/>'
+      + '<path d="M84 38c2-8 13-9 16-2 4-7 15-4 15 3 0 6-8 11-15 15-7-4-16-9-16-16z" style="fill:var(--accent);stroke-width:3.4"/>'
+      + '<path d="M174 14l2.6 5.6 6 .7-4.5 4 1.3 6-5.4-3.2-5.4 3.2 1.3-6-4.5-4 6-.7z" style="fill:var(--accent);stroke-width:2.6"/>',
+    suitcase: ''
+      + '<rect x="44" y="60" width="112" height="80" rx="13" style="fill:var(--accent)"/>'
+      + '<path d="M78 60V46a9 9 0 0 1 9-9h26a9 9 0 0 1 9 9v14"/>'
+      + '<path d="M80 62v76M120 62v76"/>'
+      + '<rect x="64" y="84" width="18" height="18" rx="4" style="fill:var(--paper-2);stroke-width:3.5"/>'
+      + '<rect x="118" y="96" width="22" height="16" rx="4" style="fill:var(--paper-2);stroke-width:3.5" transform="rotate(8 129 104)"/>'
+      + '<path d="M22 34c0-7 6-12 13-12 3-7 12-9 18-4 7-2 14 3 14 10 6 1 9 5 9 10H26c-3 0-4-2-4-4z" style="fill:var(--paper-2);stroke-width:4"/>'
+      + '<path d="M104 46c12 4 24 4 34 2" stroke-dasharray="2 9" style="stroke-width:4"/>'
+      + '<path d="M138 20l36 14-26 9-6 21-9-25z" style="fill:var(--paper-2);stroke-width:4"/>',
+    laptop: ''
+      + '<rect x="42" y="34" width="116" height="76" rx="9" style="fill:var(--paper-2)"/>'
+      + '<path d="M76 58l-13 13 13 13M102 58l13 13-13 13M94 54l-8 34"/>'
+      + '<path d="M24 118h152l-12 18H36z" style="fill:var(--accent)"/>'
+      + '<path d="M84 127h32" style="stroke-width:4"/>'
+      + '<path d="M168 34l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" style="fill:var(--accent);stroke-width:2.5"/>'
+      + '<path d="M22 42l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" style="fill:var(--accent);stroke-width:2.5"/>',
+    tower: ''
+      + '<path d="M100 18l17 34-9 20 12 66H80l12-66-9-20z" style="fill:var(--paper-2)"/>'
+      + '<path d="M100 4v14M83 52h34M76 96h48M90 72h20M86 120h28"/>'
+      + '<path d="M96 38h8l-4-20z" style="fill:var(--accent);stroke-width:4"/>'
+      + '<circle cx="164" cy="34" r="15" style="fill:var(--accent);stroke-width:4"/>'
+      + '<path d="M164 8v8M164 52v8M138 34h8M182 34h8M146 16l6 6M182 52l-6-6M182 16l-6 6M146 52l6-6" style="stroke-width:3.5"/>'
+      + '<path d="M18 54c0-7 6-12 13-12 3-8 13-9 19-4 7-2 14 3 14 10 6 1 9 5 9 10H22c-3 0-4-2-4-4z" style="fill:var(--paper-2);stroke-width:4"/>'
+      + '<path d="M8 150c26-8 52-8 78 0s52 8 78 0 28-5 30-4" stroke-dasharray="1 12" style="stroke-width:4"/>',
+    rocket: ''
+      + '<path d="M100 14c25 24 25 74 11 104H89C75 88 75 38 100 14z" style="fill:var(--paper-2)"/>'
+      + '<circle cx="100" cy="62" r="13" style="fill:var(--accent)"/>'
+      + '<path d="M89 90l-18 30 20-8M111 90l18 30-20-8" style="fill:var(--accent)"/>'
+      + '<path d="M94 118c0 12 4 22 6 28 2-6 6-16 6-28" style="fill:var(--accent)"/>'
+      + '<path d="M140 132l12-12 9 6 20-24M172 98l9 4-3 10"/>'
+      + '<path d="M152 26l2.4 5.6 6 2.4-6 2.4L152 42l-2.4-5.6-6-2.4 6-2.4z" style="fill:var(--accent);stroke-width:2.5"/>'
+      + '<path d="M38 40l2.4 5.6 6 2.4-6 2.4L38 56l-2.4-5.6-6-2.4 6-2.4z" style="fill:var(--accent);stroke-width:2.5"/>'
+      + '<circle cx="36" cy="102" r="4" style="fill:var(--accent);stroke-width:2.5"/>'
+      + '<circle cx="58" cy="124" r="3" style="fill:var(--accent);stroke-width:2.5"/>',
+    home: ''
+      + '<path d="M20 60c0-9 8-16 17-16 4-12 18-16 27-7 11-4 22 4 22 15 10 1 16 8 16 17H26c-4 0-6-4-6-9z" style="fill:var(--paper-2)"/>'
+      + '<path d="M42 78l-3 12M62 78l-3 12M82 78l-3 12" style="stroke-width:4"/>'
+      + '<path d="M104 150V100l40-30 40 30v50z" style="fill:var(--accent)"/>'
+      + '<path d="M94 104l50-38 50 38"/>'
+      + '<rect x="128" y="114" width="32" height="36" rx="4" style="fill:var(--paper-2);stroke-width:4"/>'
+      + '<circle cx="152" cy="132" r="3" style="fill:var(--ink);stroke:none"/>'
+      + '<path d="M144 80c-4-5-10-2-10 3 0 5 6 8 10 11 4-3 10-6 10-11 0-5-6-8-10-3z" style="fill:var(--paper-2);stroke-width:3.2"/>',
+    robot: ''
+      + '<rect x="54" y="42" width="96" height="72" rx="16" style="fill:var(--paper-2)"/>'
+      + '<circle cx="84" cy="74" r="7" style="fill:var(--ink);stroke:none"/>'
+      + '<circle cx="120" cy="74" r="7" style="fill:var(--ink);stroke:none"/>'
+      + '<path d="M84 94c9 7 21 7 30 0"/>'
+      + '<path d="M102 42V26"/><circle cx="102" cy="19" r="7" style="fill:var(--accent)"/>'
+      + '<path d="M44 66h10M44 86h10M150 66h10M150 86h10"/>'
+      + '<path d="M68 128h68M80 128v14M124 128v14"/>'
+      + '<circle cx="172" cy="100" r="17" style="fill:var(--accent);stroke-width:4"/>'
+      + '<path d="M172 74v8M172 118v8M146 100h8M190 100h8M154 82l6 6M184 112l6 6M190 82l-6 6M154 118l6-6" style="stroke-width:4"/>'
+      + '<path d="M24 34l2.2 5 5 2.2-5 2.2L24 48l-2.2-4.6-5-2.2 5-2.2z" style="fill:var(--accent);stroke-width:2.5"/>',
+    globe: ''
+      + '<circle cx="86" cy="84" r="46" style="fill:var(--paper-2)"/>'
+      + '<path d="M40 84h92M86 38c14 12 14 80 0 92M86 38c-14 12-14 80 0 92M48 58c22 10 54 10 76 0M48 110c22-10 54-10 76 0" style="stroke-width:3.5"/>'
+      + '<path d="M62 66c8-6 18-4 20 4 2 7-10 12-16 8-5-3-8-8-4-12zM96 92c8-5 18 0 16 8-2 8-12 12-20 8-6-4-2-12 4-16z" style="fill:var(--accent);stroke-width:3"/>'
+      + '<path d="M132 40c22 8 38 30 40 58" stroke-dasharray="2 10" style="stroke-width:4"/>'
+      + '<path d="M120 44l34-10-10 25-9-7-15-8z" style="fill:var(--accent);stroke-width:4"/>'
+      + '<path d="M172 24l2.4 5.6 6 2.4-6 2.4L172 40l-2.4-5.6-6-2.4 6-2.4z" style="fill:var(--accent);stroke-width:2.5"/>'
+      + '<path d="M22 126l2.4 5.6 6 2.4-6 2.4L22 142l-2.4-5.6-6-2.4 6-2.4z" style="fill:var(--accent);stroke-width:2.5"/>',
+    plane: ''
+      + '<path d="M18 100c26-40 62-56 106-48" stroke-dasharray="2 9" style="stroke-width:4"/>'
+      + '<path d="M128 14l52 16-36 12-8 24-14-28z" style="fill:var(--accent)"/>'
+      + '<path d="M130 38l48-8" style="stroke-width:3.5"/>'
+      + '<path d="M30 30c0-7 6-12 13-12 3-8 13-9 19-4 7-2 14 3 14 10 6 1 9 5 9 10H34c-3 0-4-2-4-4z" style="fill:var(--paper-2);stroke-width:4"/>'
+  };
+
+  var SKYLINE_SVG = '<svg viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax meet" aria-hidden="true" fill="none" stroke="var(--ink)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">'
+    + '<g filter="url(#crayon)" opacity=".8">'
+    + '<path d="M0 202c120-8 240-8 360 0s240 8 360 0 240-8 360 0 120 6 120 6"/>'
+    + '<path d="M120 202V126M120 36v37M108 62l12-26 12 26"/>'
+    + '<circle cx="120" cy="88" r="15" style="fill:var(--accent)"/>'
+    + '<circle cx="120" cy="134" r="22" style="fill:var(--paper-2)"/>'
+    + '<circle cx="120" cy="180" r="13" style="fill:var(--paper-2)"/>'
+    + '<path d="M110 150l10-16 10 16"/>'
+    + '<path d="M188 202c-8-54 2-108 26-154 10 46 12 106 6 154z" style="fill:color-mix(in srgb,var(--accent) 24%, var(--paper))"/>'
+    + '<path d="M244 202l6-96h38l6 96z" style="fill:var(--paper-2)"/>'
+    + '<rect x="258" y="126" width="14" height="18" rx="4" style="fill:var(--paper-2)"/>'
+    + '<path d="M250 168h48M250 184h48"/>'
+    + '<path d="M300 202v-46h28v46M342 202v-70h24v70M378 202v-34h32v34M420 202v-56h20v56"/>'
+    + '<path d="M520 202c30-52 64-96 100-118 36 22 70 66 100 118z" style="fill:color-mix(in srgb,var(--accent) 15%, var(--paper))"/>'
+    + '<path d="M588 112l14 18 18-8 16 14 18-10 8 12"/>'
+    + '<path d="M880 202l-26-112 26-42 26 42-26 112z" style="fill:var(--paper-2)"/>'
+    + '<path d="M906 116h-52M916 144h-72M896 92h-32M860 202l20-72 20 72M880 48V22"/>'
+    + '<path d="M1006 202l8-124 10-32 10 32 8 124z" style="fill:var(--paper-2)"/>'
+    + '<path d="M1010 122h28M1006 148h36M1014 78h22"/>'
+    + '<path d="M1056 202v-52h30v52M1092 202v-76h26v76M1124 202v-40h34v40"/>'
+    + '<path d="M70 62c0-8 7-14 15-14 3-9 15-11 22-5 8-3 17 3 17 12 7 1 11 6 11 12H76c-4 0-6-3-6-5z" style="fill:var(--paper-2)"/>'
+    + '<path d="M690 52c0-8 7-14 15-14 3-9 15-11 22-5 8-3 17 3 17 12 7 1 11 6 11 12H696c-4 0-6-3-6-5z" style="fill:var(--paper-2)"/>'
+    + '<path d="M690 100c8-8 16-8 24 0M730 108c10-10 20-10 30 0M240 44c8-8 16-8 24 0"/>'
+    + '</g></svg>';
+
+  var DATA = {
+    zh: {
+      htmlLang: 'zh-CN',
+      title: '夏晔 Andy Xia · 蜡笔时间线履历',
+      desc: '夏晔 Andy Xia 的蜡笔手绘风横滑时间线履历：从商务日语毕业到 Nike 供应链 AI 工程师，支持中文、English、日本語。',
+      ui: {
+        brand: '夏晔 · Andy Xia',
+        brandSub: '蜡笔履历',
+        lang: '语言',
+        timeline: '人生时间线',
+        timelineStart: '开始',
+        prev: '上一站',
+        next: '下一站',
+        start: '开始旅程',
+        backToStart: '回到起点',
+        swipe: '左右滑动，沿蜡笔线慢慢看',
+        goTo: '跳到',
+        skillsDot: '技能',
+        contactDot: '联系',
+        contactStamp: '你好呀！',
+        scrollMore: '向下滑动看更多'
+      },
+      hero: {
+        accent: '#F06449',
+        eyebrow: '蜡笔时间线 · 2009 → NOW',
+        name: '夏晔',
+        nameEn: 'Andy Xia',
+        role: '高级软件工程师 III · 前沿部署工程师（FDE）@ Nike',
+        lead: '从商务日语毕业生，到 Nike 供应链的 AI 工程师。在上海与东京之间，我用 16 年把「语言」和「代码」画成了同一条路。',
+        stats: [
+          { v: '16+', l: '年软件工程' },
+          { v: '9', l: '年日本工作与生活' },
+          { v: '3', l: '种工作语言' },
+          { v: '180→45', l: '天 · 排产周期' }
+        ],
+        chips: ['上海 ↔ 东京 ↔ 大阪', '后端 / 全栈 / AI', 'FDE · 前沿部署工程师']
+      },
+      chapters: [
+        {
+          id: 'start', badge: '2009', era: '起点', accent: '#EF5B4C', icon: 'books',
+          stamp: '语言是画笔',
+          org: '商务日语（大专）', role: '从语言出发', period: '2005 – 2009', place: '中国',
+          title: '商务日语专业毕业',
+          story: '从商务日语专业毕业。那时还不会写代码，但日语已经成了后来所有跨国机会的钥匙。',
+          bullets: [
+            '系统学习商务日语，打下跨文化沟通的底子',
+            '毕业时决定换个方向：去学软件工程',
+            '日语 + 技术，成了之后 16 年的组合拳'
+          ],
+          tags: ['商务日语', '跨文化沟通', '日语母语级']
+        },
+        {
+          id: 'pivot', badge: '2010', era: '转向', accent: '#F2B33D', icon: 'suitcase',
+          stamp: '出发！',
+          org: '技术研修生 · 大阪', role: 'Software Engineering Trainee', period: '2009 – 2010', place: '日本 · 大阪',
+          title: '补一年软件工程，去大阪研修一年',
+          story: '先花一年时间系统补软件工程，又机缘巧合得到一个去日本研修的机会。在大阪的一年，第一次真正用日语理解和参与软件开发。',
+          bullets: [
+            '一年软件工程培训，从零建立开发基础',
+            '大阪一年技术研修与实习',
+            '熟悉日本开发流程与团队协作方式',
+            '回国后，正式开始 IT 软件工程师职业生涯'
+          ],
+          tags: ['软件工程培训', '大阪研修', '实习']
+        },
+        {
+          id: 'ncs', badge: '2010–13', era: '入行', accent: '#3E97CC', icon: 'laptop',
+          stamp: '代码第一站',
+          org: '上海 NCS 系统有限公司', role: '初级软件工程师', period: '2010.04 – 2013.01', place: '中国 · 上海',
+          title: '上海 NCS · 对日外包初体验',
+          story: '回国后的第一份正式 IT 工作。对日外包，直接和日方确认需求，用 VB.NET + SQL Server 做制造管理系统。第一次把日语、需求和代码连成了一条线。',
+          bullets: [
+            '制造管理系统批处理程序与页面开发',
+            'VB.NET + SQL Server',
+            '直接与日方确认需求、对齐规格'
+          ],
+          tags: ['VB.NET', 'SQL Server', '对日外包']
+        },
+        {
+          id: 'powerstar', badge: '2013–18', era: '再渡日本', accent: '#7A62C9', icon: 'tower',
+          stamp: '大手现场',
+          org: 'Power Star 株式会社', role: '高级工程师', period: '2013.06 – 2018.03', place: '日本 · 东京',
+          title: '东京五年 · 日本大手项目现场',
+          story: '2013 年再次赴日。五年里扎进 NEC、NTT、富士通、MUFG 等日本大手企业的项目现场，从需求确认到模块交付，也把技术栈铺到了 C#/.NET、SQL Server、jQuery 和 iOS。',
+          bullets: [
+            'NEC / NTT / 富士通 / MUFG 等大手客户项目',
+            'SoftBank 呼叫中心迁移、三菱 UFJ 证券 / Kabu.com 交易系统、NTT DATA WAON POINT iOS 读卡器',
+            'C# / .NET + SQL Server 复杂查询与交易数据处理',
+            '独立完成模块交付：需求、开发、验证一把抓'
+          ],
+          clients: ['NEC', 'NTT', '富士通', 'MUFG', 'SoftBank', 'NTT DATA'],
+          tags: ['C# / .NET', 'SQL Server', 'Objective-C', '东京']
+        },
+        {
+          id: 'igs', badge: '2018–21', era: '创业上市', accent: '#3FA36B', icon: 'rocket',
+          stamp: '从 0 到上市',
+          org: 'Institution for a Global Society（IGS）', role: '技术负责人（Team Lead）', period: '2018.04 – 2021.10', place: '日本 · 东京',
+          title: '技术负责人 · 4 年内公司上市',
+          story: '在日本的最后一份工作，加入一家创业公司。从写代码到带团队：负责日本应届生招聘评估系统的整体架构，带 10 人多国籍工程团队。4 年内，公司成功在日本东交所（MOTHERS）上市。',
+          stat: { big: '4 年', label: '从加入创业公司到东交所上市' },
+          bullets: [
+            '整体架构：Go / Echo 后端、Angular 招聘方/管理后台、Vue + Fabric.js 移动答题端、ECharts 报表',
+            '带领 10 人多国籍工程团队：分工、进度、客户与产品沟通',
+            '把评估业务规则拆成可执行的技术方案',
+            '4 年内公司成功上市'
+          ],
+          tags: ['Go / Echo', 'Angular', 'Vue', 'Team Lead']
+        },
+        {
+          id: 'nike1', badge: '2022–24', era: '回国 · Contractor', accent: '#F08A35', icon: 'home',
+          stamp: 'Contractor',
+          org: 'Nike · 中国上海', role: '软件工程师（Contractor）', period: '2022.03 – 2024 / 2025', place: '中国 · 上海',
+          title: '上海封城期间，以 Contractor 加入 NIKE',
+          story: '2022 年新冠疫情时回国，经历了上海封城，并以 contractor 的形式加入 NIKE。接下来的三年：主导 Nike 中国官网本地化迁移上线，再用 Taro 重构电商与活动报名小程序。',
+          bullets: [
+            '主导 Nike 中国官网（nike.com.cn）本地化迁移：Next.js 前端、国内 CDN / 反爬 / 监控 / SDK',
+            '与北美团队制定迁移策略，Docker + Jenkins CI/CD，Playwright E2E',
+            '6 个月上线，日均约 80.4 万 IP / 367.4 万 PV 平稳运行',
+            'Taro + TypeScript 重构电商 / 活动报名小程序，抽取共用模块'
+          ],
+          tags: ['Next.js', 'React', 'Taro', 'Docker', 'Jenkins'],
+          sideQuest: {
+            label: '支线任务 · 兼职',
+            title: 'M-INT 株式会社 · 首席工程师',
+            period: '2021.12 – 2026.09',
+            text: '面向日本医疗机构的 SaaS 从零到上线：Go（Gin）+ Vue、MySQL / PostgreSQL；用 Airflow + Spark 搭建全国医疗机构主数据 ETL；AI 生成诊疗情报提供书，已进入真实医疗流程。'
+          }
+        },
+        {
+          id: 'nike2', badge: '2025–', era: '转正 · FDE', accent: '#E2507A', icon: 'robot',
+          stamp: '180 → 45 天',
+          org: 'Nike · 供应链团队', role: '高级软件工程师 III / 前沿部署工程师（FDE）', period: '2025 – 至今', place: '中国 · 上海',
+          title: '转为 NIKE 正式员工，成为供应链 FDE',
+          story: '2025 年转为 NIKE 正式员工，在供应链团队担任 FDE。直接对接计划员和业务方，把模糊需求拆成可落地的方案；在 Databricks 上用 AI 工具和 LangGraph / RAG 智能体，把排产计划周期从 180 天压到 45 天。',
+          stat: { big: '180 → 45', label: '天 · 供应链排产计划周期' },
+          bullets: [
+            'Databricks 内部应用（Apps + Jobs）：供应链数据预处理自动化 / 半自动化',
+            'Python + LangGraph + RAG 智能体：自然语言查数、问答',
+            '计划周期 180 天 → 45 天',
+            'Vibe coding：单人维持每周 150–200 个 PR 的迭代'
+          ],
+          tags: ['Python', 'LangGraph', 'RAG', 'Databricks', 'React']
+        }
+      ],
+      finale: {
+        skillsAccent: '#2F9E8F',
+        contactAccent: '#7A62C9',
+        badge: 'NOW',
+        skillsEra: '技能背包',
+        skillsHeadline: '技能背包',
+        skillsLede: '16 年攒下的工具箱：后端、数据与 AI、前端，以及把人和事连起来的方法。',
+        skillsTitle: '技能背包',
+        skills: [
+          { name: '后端', items: ['Go (Gin, Echo)', 'Python (FastAPI)', 'Node.js'] },
+          { name: '数据 & AI', items: ['Databricks', 'LangGraph', 'RAG', 'Airflow', 'Spark', 'PyTorch', 'Chroma'] },
+          { name: '前端', items: ['React', 'Next.js', 'TypeScript', 'Vue.js', 'Taro', 'Ant Design'] },
+          { name: '数据 / 云 / 工程', items: ['PostgreSQL', 'MySQL', 'SQL Server', 'AWS', 'Alibaba Cloud', 'Docker', 'Jenkins', 'Playwright'] },
+          { name: '协作 & 架构', items: ['系统架构', '技术选型', 'Team Lead', '跨团队沟通'] }
+        ],
+        langTitle: '语言',
+        langs: [
+          { name: '中文', level: '母语' },
+          { name: '日本語', level: '母语级' },
+          { name: 'English', level: '商务工作沟通' }
+        ],
+        contactEra: '下一站',
+        contactHeadline: '下一段旅程，一起画吧',
+        contactLede: '16 年，从商务日语到供应链 AI。下一站，想和你一起画。',
+        contactTitle: '联系我',
+        contacts: [
+          { label: '邮箱', value: '541075770@qq.com', href: 'mailto:541075770@qq.com' },
+          { label: '电话', value: '175 2113 4477', href: 'tel:+8617521134477' },
+          { label: '城市', value: '中国 · 上海' },
+          { label: '作品集', value: 'medi-locator.com', href: 'https://www.medi-locator.com/' }
+        ],
+        rolesLabel: '期望职位',
+        roles: '后端工程师 / 全栈工程师 / 前沿部署工程师（FDE）',
+        cta: '写封邮件给我',
+        back: '回到起点',
+        outro: '谢谢看到这里。下一段故事，一起画吧。'
+      }
+    },
+
+    en: {
+      htmlLang: 'en',
+      title: 'Andy Xia (夏晔) · Crayon Timeline CV',
+      desc: 'Andy Xia\'s hand-drawn crayon portfolio and horizontal timeline: from a Business Japanese graduate to an AI engineer on Nike\'s supply chain. Available in 中文, English and 日本語.',
+      ui: {
+        brand: 'Andy Xia · 夏晔',
+        brandSub: 'Crayon CV',
+        lang: 'Language',
+        timeline: 'Career timeline',
+        timelineStart: 'START',
+        prev: 'Prev',
+        next: 'Next',
+        start: 'Start the journey',
+        backToStart: 'Back to the start',
+        swipe: 'Swipe or drag along the crayon line',
+        goTo: 'Go to',
+        skillsDot: 'SKILLS',
+        contactDot: 'HELLO',
+        contactStamp: 'HELLO!',
+        scrollMore: 'Scroll for more'
+      },
+      hero: {
+        accent: '#F06449',
+        eyebrow: 'CRAYON TIMELINE · 2009 → NOW',
+        name: '夏晔',
+        nameEn: 'Andy Xia',
+        role: 'Senior Software Engineer III · Forward Deployed Engineer (FDE) at Nike',
+        lead: 'From a Business Japanese graduate to an AI engineer on Nike\'s supply chain. Between Shanghai and Tokyo, I have spent 16 years turning language and code into one path.',
+        stats: [
+          { v: '16+', l: 'years shipping software' },
+          { v: '9', l: 'years in Japan' },
+          { v: '3', l: 'working languages' },
+          { v: '180→45', l: 'days · planning cycle' }
+        ],
+        chips: ['Shanghai ↔ Tokyo ↔ Osaka', 'Backend / Full-stack / AI', 'FDE · Forward Deployed Engineer']
+      },
+      chapters: [
+        {
+          id: 'start', badge: '2009', era: 'START', accent: '#EF5B4C', icon: 'books',
+          stamp: 'Language is a brush',
+          org: 'Business Japanese (College Diploma)', role: 'Starting with language', period: '2005 – 2009', place: 'China',
+          title: 'Graduated in Business Japanese',
+          story: 'I graduated in Business Japanese. No code yet — but Japanese was already becoming the key to every cross-border opportunity that followed.',
+          bullets: [
+            'Built a foundation in business Japanese and cross-cultural communication',
+            'Chose a new direction after graduation: learn software engineering',
+            'Japanese + tech became my toolkit for the next 16 years'
+          ],
+          tags: ['Business Japanese', 'Cross-cultural communication', 'Native-level Japanese']
+        },
+        {
+          id: 'pivot', badge: '2010', era: 'PIVOT', accent: '#F2B33D', icon: 'suitcase',
+          stamp: 'Off we go!',
+          org: 'Technical Trainee · Osaka', role: 'Software Engineering Trainee', period: '2009 – 2010', place: 'Osaka, Japan',
+          title: 'A year of software engineering — and a year in Osaka',
+          story: 'I spent a year building software engineering fundamentals, then got a lucky break to train in Japan. My year in Osaka was the first time I really understood and shipped software in Japanese.',
+          bullets: [
+            'One-year software engineering training from scratch',
+            'One-year technical internship and training in Osaka',
+            'Learned Japanese development processes and team collaboration',
+            'Went home ready to start my IT career'
+          ],
+          tags: ['Software engineering training', 'Osaka traineeship', 'Internship']
+        },
+        {
+          id: 'ncs', badge: '2010–13', era: 'FIRST JOB', accent: '#3E97CC', icon: 'laptop',
+          stamp: 'First stop: code',
+          org: 'Shanghai NCS Systems Co., Ltd.', role: 'Junior Software Engineer', period: 'Apr 2010 – Jan 2013', place: 'Shanghai, China',
+          title: 'Shanghai NCS · Offshore development for Japan',
+          story: 'My first full-time IT job back in China. Offshore development for Japanese clients: confirming requirements directly with Japan and building manufacturing management systems in VB.NET + SQL Server.',
+          bullets: [
+            'Batch jobs and pages for manufacturing management systems',
+            'VB.NET + SQL Server',
+            'Confirmed requirements and specs directly with the Japanese side'
+          ],
+          tags: ['VB.NET', 'SQL Server', 'Offshore development']
+        },
+        {
+          id: 'powerstar', badge: '2013–18', era: 'BACK TO JAPAN', accent: '#7A62C9', icon: 'tower',
+          stamp: 'On-site at the top',
+          org: 'Power Star Co., Ltd.', role: 'Senior Engineer', period: 'Jun 2013 – Mar 2018', place: 'Tokyo, Japan',
+          title: 'Five years in Tokyo · Enterprise projects',
+          story: 'Back to Japan in 2013. For five years I worked on-site for major Japanese enterprises — NEC, NTT, Fujitsu, MUFG and more — owning everything from requirement confirmation to module delivery across C#/.NET, SQL Server, jQuery and iOS.',
+          bullets: [
+            'Client projects with NEC, NTT, Fujitsu and MUFG',
+            'SoftBank call-center migration, Mitsubishi UFJ Securities / Kabu.com trading system, NTT DATA WAON POINT iOS card reader',
+            'C# / .NET + SQL Server: complex queries and trading data',
+            'Owned module delivery end to end — requirements, code, verification'
+          ],
+          clients: ['NEC', 'NTT', 'Fujitsu', 'MUFG', 'SoftBank', 'NTT DATA'],
+          tags: ['C# / .NET', 'SQL Server', 'Objective-C', 'Tokyo']
+        },
+        {
+          id: 'igs', badge: '2018–21', era: 'STARTUP → IPO', accent: '#3FA36B', icon: 'rocket',
+          stamp: '0 → IPO',
+          org: 'Institution for a Global Society (IGS)', role: 'Technical Lead (Team Lead)', period: 'Apr 2018 – Oct 2021', place: 'Tokyo, Japan',
+          title: 'Team Lead · Listed within 4 years',
+          story: 'My last job in Japan: joining a startup. I moved from writing code to leading a 10-person multinational team, owning the architecture of a graduate recruitment assessment platform. Within four years, the company listed on the Tokyo Stock Exchange (MOTHERS).',
+          stat: { big: '4 yrs', label: 'From joining the startup to its TSE listing' },
+          bullets: [
+            'Architecture: Go / Echo backend, Angular recruiter/admin console, Vue + Fabric.js mobile app, ECharts reporting',
+            'Led a 10-person multinational engineering team: task allocation, schedule, client and product communication',
+            'Turned assessment business rules into buildable technical designs',
+            'Company went public within four years'
+          ],
+          tags: ['Go / Echo', 'Angular', 'Vue', 'Team Lead']
+        },
+        {
+          id: 'nike1', badge: '2022–24', era: 'HOMECOMING · CONTRACTOR', accent: '#F08A35', icon: 'home',
+          stamp: 'Contractor',
+          org: 'Nike · Shanghai, China', role: 'Software Engineer (Contractor)', period: 'Mar 2022 – 2024 / 2025', place: 'Shanghai, China',
+          title: 'Joined NIKE as a contractor during the Shanghai lockdown',
+          story: 'In 2022, during the pandemic, I came back to China, lived through the Shanghai lockdown, and joined NIKE as a contractor. Over the next three years I led the Nike China site localization launch and rebuilt the e-commerce and event mini-programs in Taro.',
+          bullets: [
+            'Led localization migration of Nike China (nike.com.cn): Next.js, local CDN / anti-bot / monitoring / SDKs',
+            'Set migration strategy with the North America team; Docker + Jenkins CI/CD, Playwright E2E',
+            'Launched in six months · ~804K IPs / 3.67M page views per day, running steadily',
+            'Rebuilt e-commerce and event mini-programs in Taro + TypeScript with shared modules'
+          ],
+          tags: ['Next.js', 'React', 'Taro', 'Docker', 'Jenkins'],
+          sideQuest: {
+            label: 'SIDE QUEST · PART-TIME',
+            title: 'M-INT Co., Ltd. · Principal Engineer',
+            period: 'Dec 2021 – Sep 2026',
+            text: 'A healthcare SaaS for Japanese institutions, built solo from zero to launch: Go (Gin) + Vue, MySQL / PostgreSQL; nationwide institution master-data ETL on Airflow + Spark; AI-generated medical referral documents now used in real clinical workflows.'
+          }
+        },
+        {
+          id: 'nike2', badge: '2025–', era: 'FULL-TIME · FDE', accent: '#E2507A', icon: 'robot',
+          stamp: '180 → 45 days',
+          org: 'Nike · Supply Chain', role: 'Senior Software Engineer III / Forward Deployed Engineer (FDE)', period: '2025 – Present', place: 'Shanghai, China',
+          title: 'Became a full-time NIKE employee and Supply Chain FDE',
+          story: 'In 2025 I converted to full-time at NIKE as an FDE on the Supply Chain team. I sit directly with planners and business stakeholders, turning vague needs into shippable plans — and with Databricks, AI tooling, and a LangGraph / RAG agent, cut the planning cycle from 180 days to 45.',
+          stat: { big: '180 → 45', label: 'days · supply-chain planning cycle' },
+          bullets: [
+            'Databricks apps (Apps + Jobs): automating supply-chain data preprocessing',
+            'Python + LangGraph + RAG agent: natural-language data queries and Q&A',
+            'Planning cycle: 180 days → 45 days',
+            'Vibe coding: 150–200 PRs per week, solo'
+          ],
+          tags: ['Python', 'LangGraph', 'RAG', 'Databricks', 'React']
+        }
+      ],
+      finale: {
+        skillsAccent: '#2F9E8F',
+        contactAccent: '#7A62C9',
+        badge: 'NOW',
+        skillsEra: 'SKILL BACKPACK',
+        skillsHeadline: 'Skill backpack',
+        skillsLede: 'A toolbox built over 16 years: backend, data and AI, frontend — and the craft of connecting people and systems.',
+        skillsTitle: 'Skill backpack',
+        skills: [
+          { name: 'Backend', items: ['Go (Gin, Echo)', 'Python (FastAPI)', 'Node.js'] },
+          { name: 'Data & AI', items: ['Databricks', 'LangGraph', 'RAG', 'Airflow', 'Spark', 'PyTorch', 'Chroma'] },
+          { name: 'Frontend', items: ['React', 'Next.js', 'TypeScript', 'Vue.js', 'Taro', 'Ant Design'] },
+          { name: 'Data / Cloud / Eng', items: ['PostgreSQL', 'MySQL', 'SQL Server', 'AWS', 'Alibaba Cloud', 'Docker', 'Jenkins', 'Playwright'] },
+          { name: 'Architecture & Collaboration', items: ['System architecture', 'Tech selection', 'Team Lead', 'Cross-team communication'] }
+        ],
+        langTitle: 'Languages',
+        langs: [
+          { name: 'Chinese', level: 'Native' },
+          { name: '日本語', level: 'Native level' },
+          { name: 'English', level: 'Professional working' }
+        ],
+        contactEra: 'NEXT STOP',
+        contactHeadline: 'Shall we draw the next stop together?',
+        contactLede: '16 years, from Business Japanese to supply-chain AI. The next station is one I would love to draw with you.',
+        contactTitle: 'Get in touch',
+        contacts: [
+          { label: 'Email', value: '541075770@qq.com', href: 'mailto:541075770@qq.com' },
+          { label: 'Phone', value: '+86 175 2113 4477', href: 'tel:+8617521134477' },
+          { label: 'City', value: 'Shanghai, China' },
+          { label: 'Portfolio', value: 'medi-locator.com', href: 'https://www.medi-locator.com/' }
+        ],
+        rolesLabel: 'Open to',
+        roles: 'Backend Engineer / Full-Stack Engineer / Forward Deployed Engineer (FDE)',
+        cta: 'Email me',
+        back: 'Back to the start',
+        outro: 'Thanks for scrolling this far. Let\'s draw the next story together.'
+      }
+    },
+
+    ja: {
+      htmlLang: 'ja',
+      title: '夏晔 Andy Xia · クレヨン・タイムライン履歴書',
+      desc: '夏晔（Andy Xia）のクレヨン手描き風・横スクロール履歴書。ビジネス日本語の卒業からNikeサプライチェーンAIエンジニアまで。中文・English・日本語に対応。',
+      ui: {
+        brand: '夏晔 · Andy Xia',
+        brandSub: 'クレヨン履歴書',
+        lang: '言語',
+        timeline: 'キャリア・タイムライン',
+        timelineStart: 'スタート',
+        prev: '前へ',
+        next: '次へ',
+        start: '旅をはじめる',
+        backToStart: 'スタートへ戻る',
+        swipe: '左右にスワイプして、クレヨンの線をたどろう',
+        goTo: '移動',
+        skillsDot: 'スキル',
+        contactDot: '連絡',
+        contactStamp: 'こんにちは！',
+        scrollMore: '下へスクロール'
+      },
+      hero: {
+        accent: '#F06449',
+        eyebrow: 'クレヨン・タイムライン · 2009 → NOW',
+        name: '夏晔',
+        nameEn: 'Andy Xia',
+        role: 'シニアソフトウェアエンジニア III／Forward Deployed Engineer（FDE）@ Nike',
+        lead: 'ビジネス日本語の卒業生から、NikeサプライチェーンのAIエンジニアへ。上海と東京を行き来しながら、16年かけて「言葉」と「コード」をひとつの道にしてきました。',
+        stats: [
+          { v: '16+', l: '年の開発経験' },
+          { v: '9', l: '年 日本での仕事と生活' },
+          { v: '3', l: '言語で働く' },
+          { v: '180→45', l: '日 · 計画サイクル' }
+        ],
+        chips: ['上海 ↔ 東京 ↔ 大阪', 'バックエンド／フルスタック／AI', 'FDE · Forward Deployed Engineer']
+      },
+      chapters: [
+        {
+          id: 'start', badge: '2009', era: 'スタート', accent: '#EF5B4C', icon: 'books',
+          stamp: '言葉は筆',
+          org: 'ビジネス日本語（短期大学）', role: '言葉から始まる', period: '2005 – 2009', place: '中国',
+          title: 'ビジネス日本語専攻を卒業',
+          story: 'ビジネス日本語を専攻して卒業。まだコードは書けませんでしたが、日本語はその後のすべての国際的なチャンスを開く鍵になりました。',
+          bullets: [
+            'ビジネス日本語を体系的に学び、異文化コミュニケーションの土台に',
+            '卒業を機に方向転換：ソフトウェア工学を学ぶことを決意',
+            '日本語＋技術が、この先16年の武器に'
+          ],
+          tags: ['ビジネス日本語', '異文化コミュニケーション', '日本語ネイティブ']
+        },
+        {
+          id: 'pivot', badge: '2010', era: '転向', accent: '#F2B33D', icon: 'suitcase',
+          stamp: '出発！',
+          org: '技術研修生 · 大阪', role: 'Software Engineering Trainee', period: '2009 – 2010', place: '日本 · 大阪',
+          title: 'ソフトウェア工学1年、そして大阪で1年研修',
+          story: 'まず1年かけてソフトウェア工学の基礎を固め、ご縁があって日本での研修へ。大阪での1年は、初めて日本語で理解し、日本語で開発に参加した時間でした。',
+          bullets: [
+            '1年間のソフトウェア工学研修で基礎から構築',
+            '大阪での1年間の技術研修・実習',
+            '日本の開発プロセスとチーム協業を習得',
+            '帰国後、ITソフトウェアエンジニアとしてのキャリアをスタート'
+          ],
+          tags: ['ソフトウェア工学研修', '大阪研修', 'インターンシップ']
+        },
+        {
+          id: 'ncs', badge: '2010–13', era: 'キャリア開始', accent: '#3E97CC', icon: 'laptop',
+          stamp: 'コードの第一歩',
+          org: '上海NCSシステム有限公司', role: 'ソフトウェアエンジニア', period: '2010.04 – 2013.01', place: '中国 · 上海',
+          title: '上海NCS · 対日オフショア開発の第一歩',
+          story: '帰国後の最初の正式なITの仕事。対日オフショア開発として、日本側と直接要件を確認し、VB.NET + SQL Serverで製造管理システムを開発しました。',
+          bullets: [
+            '製造管理システムのバッチ処理プログラムと画面開発',
+            'VB.NET + SQL Server',
+            '日本側と直接コミュニケーションを取り、要件・仕様をすり合わせ'
+          ],
+          tags: ['VB.NET', 'SQL Server', '対日オフショア']
+        },
+        {
+          id: 'powerstar', badge: '2013–18', era: '再渡日', accent: '#7A62C9', icon: 'tower',
+          stamp: '大手の現場で',
+          org: 'Power Star株式会社', role: 'シニアエンジニア', period: '2013.06 – 2018.03', place: '日本 · 東京',
+          title: '東京の5年間 · 大手企業のプロジェクト現場',
+          story: '2013年に再び日本へ。5年間、NEC、NTT、富士通、MUFGといった大手企業の現場に入り、要件確認からモジュール納品まで担当。C#/.NET、SQL Server、jQuery、iOSまで技術の幅も広げました。',
+          bullets: [
+            'NEC／NTT／富士通／MUFGなど大手クライアントのプロジェクト',
+            'ソフトバンクのコールセンター移行、三菱UFJ証券／Kabu.comの取引システム、NTT DATA WAON POINT向けiOSカードリーダー',
+            'C#／.NET＋SQL Serverによる複雑なクエリと取引データ処理',
+            '要件確認から開発・検証まで、モジュールを一貫して納品'
+          ],
+          clients: ['NEC', 'NTT', '富士通', 'MUFG', 'ソフトバンク', 'NTT DATA'],
+          tags: ['C#／.NET', 'SQL Server', 'Objective-C', '東京']
+        },
+        {
+          id: 'igs', badge: '2018–21', era: '起業→上場', accent: '#3FA36B', icon: 'rocket',
+          stamp: '0→上場',
+          org: 'Institution for a Global Society（IGS）', role: 'テクニカルリード（Team Lead）', period: '2018.04 – 2021.10', place: '日本 · 東京',
+          title: 'テクニカルリード · 4年以内に上場',
+          story: '日本での最後の仕事は、スタートアップへの入社でした。コードを書く側からチームを率いる側へ。新卒採用評価システムの全体アーキテクチャを担い、10人規模の多国籍チームをリード。4年以内に東証（マザーズ）への上場を果たしました。',
+          stat: { big: '4年', label: 'スタートアップ入社から東証上場まで' },
+          bullets: [
+            '全体設計：Go／Echoバックエンド、Angular管理画面、Vue＋Fabric.js解答アプリ、EChartsレポート',
+            '10人規模の多国籍開発チームをリード：タスク割り当て、進捗、顧客・プロダクト調整',
+            '評価業務のルールを実行可能な技術要件へ落とし込み',
+            '入社から4年以内に東証上場'
+          ],
+          tags: ['Go／Echo', 'Angular', 'Vue', 'Team Lead']
+        },
+        {
+          id: 'nike1', badge: '2022–24', era: '帰国 · Contractor', accent: '#F08A35', icon: 'home',
+          stamp: 'Contractor',
+          org: 'Nike · 中国上海', role: 'ソフトウェアエンジニア（Contractor）', period: '2022.03 – 2024 / 2025', place: '中国 · 上海',
+          title: '上海ロックダウンの中、ContractorとしてNIKEへ',
+          story: '2022年、新型コロナ禍で中国へ帰国。上海のロックダウンを経験し、ContractorとしてNIKEにジョインしました。その後の3年で、Nike中国公式サイトのローカライズ移行を主導し、EC・イベント予約ミニプログラムをTaroで再構築しました。',
+          bullets: [
+            'Nike中国公式サイト（nike.com.cn）のローカライズ移行を主導：Next.js、国内CDN／Bot対策／監視／SDK',
+            '北米チームと移行方針を策定、Docker＋Jenkins CI/CD、Playwright E2E',
+            '6か月でリリース、日次約80.4万IP／367.4万PVを安定運用',
+            'EC・イベント予約ミニプログラムをTaro＋TypeScriptで再構築し共通モジュールを抽出'
+          ],
+          tags: ['Next.js', 'React', 'Taro', 'Docker', 'Jenkins'],
+          sideQuest: {
+            label: 'サイドクエスト · パートタイム',
+            title: 'M-INT株式会社 · 主任エンジニア',
+            period: '2021.12 – 2026.09',
+            text: '日本の医療機関向けSaaSをゼロから設計・開発・リリース：Go（Gin）＋Vue、MySQL／PostgreSQL。Airflow＋Sparkで全国医療機関のマスターデータETLを自動化。AIによる診療情報提供書作成機能は実際の医療業務で運用中。'
+          }
+        },
+        {
+          id: 'nike2', badge: '2025–', era: '正社員 · FDE', accent: '#E2507A', icon: 'robot',
+          stamp: '180 → 45日',
+          org: 'Nike · サプライチェーン', role: 'シニアソフトウェアエンジニア III／Forward Deployed Engineer（FDE）', period: '2025 – 現在', place: '中国 · 上海',
+          title: 'NIKE正社員へ。サプライチェーンFDEとして',
+          story: '2025年にNIKEの正社員となり、サプライチェーン部門でFDEを担当。計画担当者や事業部門と直接向き合い、曖昧な要望を実行可能な計画に落とし込みます。DatabricksとAI、LangGraph／RAGエージェントで、計画策定サイクルを180日から45日へ短縮しました。',
+          stat: { big: '180 → 45', label: '日 · サプライチェーン計画サイクル' },
+          bullets: [
+            'Databricks上の社内アプリ（Apps＋Jobs）：サプライチェーン前処理を自動・半自動化',
+            'Python＋LangGraph＋RAGエージェント：自然言語でのデータ検索・質問応答',
+            '計画サイクル 180日 → 45日',
+            'バイブコーディング：1人で週150〜200件のPRを継続'
+          ],
+          tags: ['Python', 'LangGraph', 'RAG', 'Databricks', 'React']
+        }
+      ],
+      finale: {
+        skillsAccent: '#2F9E8F',
+        contactAccent: '#7A62C9',
+        badge: 'NOW',
+        skillsEra: 'スキルバックパック',
+        skillsHeadline: 'スキルバックパック',
+        skillsLede: '16年かけて集めた道具箱。バックエンド、データ＆AI、フロントエンド、そして人と仕組みをつなぐ力。',
+        skillsTitle: 'スキルバックパック',
+        skills: [
+          { name: 'バックエンド', items: ['Go (Gin, Echo)', 'Python (FastAPI)', 'Node.js'] },
+          { name: 'データ＆AI', items: ['Databricks', 'LangGraph', 'RAG', 'Airflow', 'Spark', 'PyTorch', 'Chroma'] },
+          { name: 'フロントエンド', items: ['React', 'Next.js', 'TypeScript', 'Vue.js', 'Taro', 'Ant Design'] },
+          { name: 'DB／クラウド／開発基盤', items: ['PostgreSQL', 'MySQL', 'SQL Server', 'AWS', 'Alibaba Cloud', 'Docker', 'Jenkins', 'Playwright'] },
+          { name: '設計・リーダーシップ', items: ['システムアーキテクチャ', '技術選定', 'Team Lead', 'チーム間調整'] }
+        ],
+        langTitle: '言語',
+        langs: [
+          { name: '中国語', level: '母語' },
+          { name: '日本語', level: 'ネイティブレベル' },
+          { name: '英語', level: 'ビジネスレベル' }
+        ],
+        contactEra: '次の駅',
+        contactHeadline: '次の物語を、一緒に描きましょう',
+        contactLede: 'ビジネス日本語からサプライチェーンAIまで、16年。次の駅は、あなたと一緒に描きたい。',
+        contactTitle: 'お問い合わせ',
+        contacts: [
+          { label: 'メール', value: '541075770@qq.com', href: 'mailto:541075770@qq.com' },
+          { label: '電話', value: '175 2113 4477', href: 'tel:+8617521134477' },
+          { label: '都市', value: '中国・上海' },
+          { label: 'ポートフォリオ', value: 'medi-locator.com', href: 'https://www.medi-locator.com/' }
+        ],
+        rolesLabel: '希望職種',
+        roles: 'バックエンドエンジニア／フルスタックエンジニア／Forward Deployed Engineer（FDE）',
+        cta: 'メールを送る',
+        back: 'スタートへ戻る',
+        outro: 'ここまで読んでくれてありがとう。次の物語を一緒に描きましょう。'
+      }
+    }
+  };
+
+  var scroller = document.getElementById('scroller');
+  var brandEl = document.getElementById('brand');
+  var langEl = document.getElementById('langSwitch');
+  var controlsEl = document.getElementById('controls');
+  var metaDesc = document.getElementById('metaDesc');
+
+  var lang = loadLang();
+  var panels = [];
+  var dots = [];
+  var prevBtn = null;
+  var nextBtn = null;
+  var routeFill = null;
+  var curNum = null;
+  var activeIndex = 0;
+
+  var dragging = false;
+  var dragStartX = 0;
+  var dragStartLeft = 0;
+  var dragMoved = 0;
+  var dragPointer = null;
+  var suppressClick = false;
+
+  var navTarget = null;
+  var navTimer = 0;
+  var wheelAcc = 0;
+  var wheelLockUntil = 0;
+  var wheelResetTimer = 0;
+  var scrollTicking = false;
+
+  function esc(s){
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){
+      return c === '&' ? '&amp;' : c === '<' ? '&lt;' : c === '>' ? '&gt;' : '&quot;';
+    });
+  }
+  function clamp(v, min, max){ return Math.max(min, Math.min(max, v)); }
+  function pad2(n){ return String(n).padStart(2, '0'); }
+
+  function loadLang(){
+    try {
+      var saved = localStorage.getItem(STORE_KEY);
+      if (saved && DATA[saved]) return saved;
+    } catch (e) {}
+    var nav = (navigator.language || 'zh').toLowerCase();
+    if (nav.indexOf('ja') === 0) return 'ja';
+    if (nav.indexOf('en') === 0) return 'en';
+    return 'zh';
+  }
+
+  function prefersReducedMotion(){
+    return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  }
+
+  function doodleSvg(name, small){
+    var inner = DOODLE_PATHS[name] || '';
+    var sw = small ? 7 : 5;
+    return '<svg class="doodle-svg" viewBox="0 0 200 160" fill="none" stroke="currentColor" stroke-width="' + sw + '" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'
+      + '<g ' + (small ? '' : 'filter="url(#crayon)"') + '>' + inner + '</g></svg>';
+  }
+
+  function heroTpl(d, ui){
+    var h = d.hero;
+    var statColors = ['#F06449', '#F2B33D', '#3E97CC', '#3FA36B'];
+    var stats = h.stats.map(function(s, i){
+      return '<li style="--c:' + statColors[i % statColors.length] + '"><span class="v">' + esc(s.v) + '</span><span class="l">' + esc(s.l) + '</span></li>';
+    }).join('');
+    var chips = h.chips.map(function(c){ return '<li>' + esc(c) + '</li>'; }).join('');
+    return '<section class="panel hero" data-panel="0" data-accent="' + esc(h.accent) + '" style="--accent:' + esc(h.accent) + '" aria-labelledby="hero-name">'
+      + '<div class="panel-body">'
+      + '<div class="hero-inner">'
+      + '<div class="hero-sun" aria-hidden="true">' + SUN_SVG + '</div>'
+      + '<div class="hero-plane" aria-hidden="true">' + doodleSvg('plane', false) + '</div>'
+      + '<div class="hero-globe" aria-hidden="true">' + doodleSvg('globe', false) + '</div>'
+      + '<div class="hero-content">'
+      + '<p class="hero-eyebrow">' + esc(h.eyebrow) + '</p>'
+      + '<div class="hero-title">'
+      + '<h1 class="hero-name" id="hero-name"><span class="cn">' + esc(h.name) + '</span><span class="en">' + esc(h.nameEn) + '</span></h1>'
+      + '<p class="hero-role">' + esc(h.role) + '</p>'
+      + '</div>'
+      + '<p class="hero-lead">' + esc(h.lead) + '</p>'
+      + '<ul class="hero-stats">' + stats + '</ul>'
+      + '<ul class="hero-chips">' + chips + '</ul>'
+      + '<div class="hero-actions">'
+      + '<button class="btn-crayon" type="button" data-action="start">' + esc(ui.start) + ICON.arrowRight + '</button>'
+      + '<span class="swipe-note">' + ICON.swipe + '<span>' + esc(ui.swipe) + '</span></span>'
+      + '</div>'
+      + '</div>'
+      + '<div class="skyline" aria-hidden="true">' + SKYLINE_SVG + '</div>'
+      + '</div>'
+      + '</div>'
+      + '<div class="scroll-cue" aria-hidden="true">' + ICON.chevronDown + '<span>' + esc(ui.scrollMore) + '</span></div>'
+      + '</section>';
+  }
+
+  function chapterTpl(ch, i, ui){
+    var bullets = (ch.bullets || []).map(function(b){ return '<li>' + esc(b) + '</li>'; }).join('');
+    var tags = (ch.tags || []).map(function(t){ return '<li>' + esc(t) + '</li>'; }).join('');
+    var clients = (ch.clients || []).length
+      ? '<div class="clients">' + ch.clients.map(function(c){ return '<span class="client">' + esc(c) + '</span>'; }).join('') + '</div>'
+      : '';
+    var stat = ch.stat
+      ? '<div class="stat"><span class="stat-big">' + esc(ch.stat.big) + '</span><span class="stat-label">' + esc(ch.stat.label) + '</span></div>'
+      : '';
+    var sq = ch.sideQuest
+      ? '<aside class="side-quest"><span class="sq-label">' + esc(ch.sideQuest.label) + '</span><h3 class="sq-title">' + esc(ch.sideQuest.title) + '</h3><p class="sq-period">' + esc(ch.sideQuest.period) + '</p><p class="sq-text">' + esc(ch.sideQuest.text) + '</p></aside>'
+      : '';
+    return '<section class="panel" data-panel="' + i + '" data-accent="' + esc(ch.accent) + '" style="--accent:' + esc(ch.accent) + '" aria-labelledby="ct-' + i + '">'
+      + '<div class="panel-doodle" aria-hidden="true">' + doodleSvg(ch.icon, false) + '</div>'
+      + '<div class="station">'
+      + '<span class="year-badge">' + esc(ch.badge) + '</span>'
+      + '<span class="station-icon" aria-hidden="true">' + doodleSvg(ch.icon, true) + '</span>'
+      + '<span class="era-sticker">' + esc(ch.era) + '</span>'
+      + '</div>'
+      + '<div class="panel-body">'
+      + '<div class="panel-content">'
+      + '<div class="card-wrap">'
+      + '<article class="card">'
+      + '<span class="tape" aria-hidden="true"></span>'
+      + '<span class="stamp">' + esc(ch.stamp) + '</span>'
+      + '<div class="card-top"><span class="org">' + esc(ch.org) + '</span><span class="period">' + esc(ch.period) + (ch.place ? ' · ' + esc(ch.place) : '') + '</span></div>'
+      + '<h2 class="card-title" id="ct-' + i + '"><span>' + esc(ch.title) + '</span></h2>'
+      + '<div class="role-row"><span class="role-pill">' + esc(ch.role) + '</span></div>'
+      + stat
+      + '<p class="story">' + esc(ch.story) + '</p>'
+      + (bullets ? '<ul class="bullets">' + bullets + '</ul>' : '')
+      + clients
+      + (tags ? '<ul class="tags">' + tags + '</ul>' : '')
+      + sq
+      + '</article>'
+      + '</div>'
+      + '</div>'
+      + '</div>'
+      + '<div class="scroll-cue" aria-hidden="true">' + ICON.chevronDown + '<span>' + esc(ui.scrollMore) + '</span></div>'
+      + '</section>';
+  }
+
+  function skillsTpl(f, ui, i){
+    var skills = f.skills.map(function(g){
+      return '<div class="skills-group"><h4>' + esc(g.name) + '</h4><ul class="tags">' + g.items.map(function(x){ return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>';
+    }).join('');
+    var langs = f.langs.map(function(l){
+      return '<li><span>' + esc(l.name) + '</span><span class="lvl">' + esc(l.level) + '</span></li>';
+    }).join('');
+    return '<section class="panel finale" data-panel="' + i + '" data-accent="' + esc(f.skillsAccent) + '" style="--accent:' + esc(f.skillsAccent) + '" aria-labelledby="finale-skills-title">'
+      + '<div class="panel-doodle" aria-hidden="true">' + doodleSvg('globe', false) + '</div>'
+      + '<div class="station">'
+      + '<span class="year-badge">' + esc(f.badge) + '</span>'
+      + '<span class="station-icon" aria-hidden="true">' + doodleSvg('globe', true) + '</span>'
+      + '<span class="era-sticker">' + esc(f.skillsEra) + '</span>'
+      + '</div>'
+      + '<div class="panel-body">'
+      + '<div class="panel-content finale-wrap">'
+      + '<div class="finale-head">'
+      + '<h2 id="finale-skills-title">' + esc(f.skillsHeadline) + '</h2>'
+      + '<p class="lede">' + esc(f.skillsLede) + '</p>'
+      + '</div>'
+      + '<article class="card mini-card"><span class="tape" aria-hidden="true"></span>'
+      + '<h3 class="finale-card-title">' + esc(f.skillsTitle) + '</h3>' + skills
+      + '<div class="langs-block"><h3 class="finale-card-title">' + esc(f.langTitle) + '</h3><ul class="langs">' + langs + '</ul></div>'
+      + '</article>'
+      + '</div>'
+      + '</div>'
+      + '<div class="scroll-cue" aria-hidden="true">' + ICON.chevronDown + '<span>' + esc(ui.scrollMore) + '</span></div>'
+      + '</section>';
+  }
+
+  function contactTpl(f, ui, i){
+    var contacts = f.contacts.map(function(c){
+      var val = c.href
+        ? '<a href="' + esc(c.href) + '"' + (c.href.indexOf('http') === 0 ? ' target="_blank" rel="noopener"' : '') + '>' + esc(c.value) + '</a>'
+        : '<span class="val">' + esc(c.value) + '</span>';
+      return '<li><span class="lbl">' + esc(c.label) + '</span>' + val + '</li>';
+    }).join('');
+    return '<section class="panel finale finale-panel-2" data-panel="' + i + '" data-accent="' + esc(f.contactAccent) + '" style="--accent:' + esc(f.contactAccent) + '" aria-labelledby="finale-contact-title">'
+      + '<div class="panel-doodle" aria-hidden="true">' + doodleSvg('plane', false) + '</div>'
+      + '<div class="station">'
+      + '<span class="year-badge">' + esc(f.badge) + '</span>'
+      + '<span class="station-icon" aria-hidden="true">' + doodleSvg('plane', true) + '</span>'
+      + '<span class="era-sticker">' + esc(f.contactEra) + '</span>'
+      + '</div>'
+      + '<div class="panel-body">'
+      + '<div class="panel-content finale-wrap">'
+      + '<div class="finale-head">'
+      + '<h2 id="finale-contact-title">' + esc(f.contactHeadline) + '</h2>'
+      + '<p class="lede">' + esc(f.contactLede) + '</p>'
+      + '</div>'
+      + '<article class="card mini-card"><span class="tape" aria-hidden="true"></span>'
+      + '<span class="stamp">' + esc(ui.contactStamp) + '</span>'
+      + '<h3 class="finale-card-title">' + esc(f.contactTitle) + '</h3>'
+      + '<ul class="contacts">' + contacts + '</ul>'
+      + '<p class="roles-line"><b>' + esc(f.rolesLabel) + '</b>' + esc(f.roles) + '</p>'
+      + '<div class="finale-actions">'
+      + '<a class="btn-crayon" href="mailto:541075770@qq.com">' + ICON.mail + esc(f.cta) + '</a>'
+      + '<button class="btn-ghost" type="button" data-action="back">' + esc(f.back) + '</button>'
+      + '</div>'
+      + '</article>'
+      + '</div>'
+      + '</div>'
+      + '<p class="outro">' + esc(f.outro) + '</p>'
+      + '<div class="scroll-cue" aria-hidden="true">' + ICON.chevronDown + '<span>' + esc(ui.scrollMore) + '</span></div>'
+      + '</section>';
+  }
+
+  function render(){
+    var d = DATA[lang];
+    var ui = d.ui;
+
+    document.documentElement.lang = d.htmlLang;
+    document.title = d.title;
+    if (metaDesc) metaDesc.setAttribute('content', d.desc);
+
+    brandEl.innerHTML = ICON.pencil + '<span class="brand-txt"><span class="brand-name">' + esc(ui.brand) + '</span><span class="brand-sub">' + esc(ui.brandSub) + '</span></span>';
+    brandEl.setAttribute('aria-label', ui.brand + ' — ' + ui.backToStart);
+
+    langEl.setAttribute('aria-label', ui.lang);
+    langEl.innerHTML = LANGS.map(function(l){
+      var m = LANG_META[l];
+      return '<button type="button" data-lang="' + l + '" aria-pressed="' + (l === lang) + '" aria-label="' + esc(m.full) + '" title="' + esc(m.full) + '"><span class="full">' + esc(m.full) + '</span><span class="short">' + esc(m.short) + '</span></button>';
+    }).join('');
+
+    var html = heroTpl(d, ui);
+    d.chapters.forEach(function(ch, k){ html += chapterTpl(ch, k + 1, ui); });
+    html += skillsTpl(d.finale, ui, d.chapters.length + 1);
+    html += contactTpl(d.finale, ui, d.chapters.length + 2);
+    scroller.innerHTML = html;
+    scroller.setAttribute('aria-label', ui.timeline);
+
+    panels = Array.prototype.slice.call(scroller.querySelectorAll('.panel'));
+    activeIndex = clamp(activeIndex, 0, panels.length - 1);
+
+    var labels = [ui.timelineStart].concat(d.chapters.map(function(c){ return c.badge; }), [ui.skillsDot, ui.contactDot]);
+    var titles = [d.hero.name + ' — ' + d.hero.nameEn].concat(d.chapters.map(function(c){ return c.title; }), [d.finale.skillsHeadline, d.finale.contactHeadline]);
+    var dotsHtml = labels.map(function(lb, i){
+      return '<button class="dot" type="button" data-goto="' + i + '" aria-label="' + esc(ui.goTo + ' ' + lb + ' · ' + titles[i]) + '" title="' + esc(lb + ' · ' + titles[i]) + '" aria-current="false"><i aria-hidden="true"></i><span class="dot-label" aria-hidden="true">' + esc(lb) + '</span></button>';
+    }).join('');
+
+    controlsEl.innerHTML = '<div class="controls-inner">'
+      + '<button class="nav-btn" type="button" data-action="prev" aria-label="' + esc(ui.prev) + '" title="' + esc(ui.prev) + '">' + ICON.arrowLeft + '<span class="nav-label">' + esc(ui.prev) + '</span></button>'
+      + '<div class="route-wrap" style="--n:' + panels.length + '">'
+      + '<div class="route-track" aria-hidden="true"><div class="route-fill" id="routeFill"></div></div>'
+      + '<div class="route-dots" role="group" aria-label="' + esc(ui.timeline) + '">' + dotsHtml + '</div>'
+      + '</div>'
+      + '<div class="counter" aria-hidden="true"><span id="curNum">' + pad2(1) + '</span><span>/</span><span>' + pad2(panels.length) + '</span></div>'
+      + '<button class="nav-btn" type="button" data-action="next" aria-label="' + esc(ui.next) + '" title="' + esc(ui.next) + '"><span class="nav-label">' + esc(ui.next) + '</span>' + ICON.arrowRight + '</button>'
+      + '</div>';
+
+    prevBtn = controlsEl.querySelector('[data-action="prev"]');
+    nextBtn = controlsEl.querySelector('[data-action="next"]');
+    dots = Array.prototype.slice.call(controlsEl.querySelectorAll('.dot'));
+    routeFill = document.getElementById('routeFill');
+    curNum = document.getElementById('curNum');
+
+    navTarget = activeIndex;
+    clearTimeout(navTimer);
+    navTimer = setTimeout(function(){ navTarget = null; }, 120);
+    if (panels[activeIndex]) scroller.scrollLeft = panels[activeIndex].offsetLeft;
+    setActive(activeIndex);
+    setupCues();
+    requestAnimationFrame(function(){ goTo(activeIndex, true); refreshCues(); });
+  }
+
+  function syncCue(panel){
+    if (!panel) return;
+    var body = panel.querySelector('.panel-body');
+    if (!body) return;
+    var scrollable = body.scrollHeight > body.clientHeight + 4;
+    panel.classList.toggle('is-scrollable', scrollable);
+    var atEnd = !scrollable || (body.scrollTop + body.clientHeight >= body.scrollHeight - 4);
+    panel.classList.toggle('at-end', atEnd);
+  }
+  function setupCues(){
+    panels.forEach(function(p){
+      var body = p.querySelector('.panel-body');
+      if (!body) return;
+      body.addEventListener('scroll', function(){ syncCue(p); }, { passive: true });
+      syncCue(p);
+    });
+  }
+  function refreshCues(){
+    panels.forEach(function(p){ syncCue(p); });
+  }
+
+  function updateProgress(){
+    if (!routeFill) return;
+    var max = scroller.scrollWidth - scroller.clientWidth;
+    var p = max > 0 ? scroller.scrollLeft / max : 0;
+    routeFill.style.width = (clamp(p, 0, 1) * 100).toFixed(2) + '%';
+  }
+
+  function setActive(i){
+    if (!panels.length) return;
+    activeIndex = clamp(i, 0, panels.length - 1);
+    panels.forEach(function(p, k){ p.classList.toggle('is-active', k === activeIndex); });
+    var accent = panels[activeIndex].getAttribute('data-accent');
+    if (accent) document.documentElement.style.setProperty('--accent', accent);
+    dots.forEach(function(dt, k){ dt.setAttribute('aria-current', k === activeIndex ? 'true' : 'false'); });
+    if (prevBtn) prevBtn.disabled = activeIndex === 0;
+    if (nextBtn) nextBtn.disabled = activeIndex === panels.length - 1;
+    if (curNum) curNum.textContent = pad2(activeIndex + 1);
+    updateProgress();
+  }
+
+  function nearestIndex(){
+    var center = scroller.scrollLeft + scroller.clientWidth / 2;
+    var best = 0;
+    var bestDist = Infinity;
+    for (var i = 0; i < panels.length; i++){
+      var p = panels[i];
+      var c = p.offsetLeft + p.offsetWidth / 2;
+      var dist = Math.abs(c - center);
+      if (dist < bestDist){ bestDist = dist; best = i; }
+    }
+    return best;
+  }
+
+  function goTo(i, instant){
+    if (!panels.length) return;
+    i = clamp(i, 0, panels.length - 1);
+    var behavior = (instant || prefersReducedMotion()) ? 'auto' : 'smooth';
+    navTarget = i;
+    clearTimeout(navTimer);
+    navTimer = setTimeout(function(){
+      navTarget = null;
+      updateProgress();
+      var near = nearestIndex();
+      if (near !== activeIndex) setActive(near);
+    }, instant ? 80 : 760);
+    scroller.scrollTo({ left: panels[i].offsetLeft, behavior: behavior });
+    setActive(i);
+    if (instant) updateProgress();
+  }
+
+  function setLang(next){
+    if (!DATA[next] || next === lang) return;
+    var focusedLang = document.activeElement && document.activeElement.getAttribute && document.activeElement.getAttribute('data-lang');
+    lang = next;
+    try { localStorage.setItem(STORE_KEY, lang); } catch (e) {}
+    render();
+    if (focusedLang){
+      var btn = langEl.querySelector('[data-lang="' + focusedLang + '"]');
+      if (btn) btn.focus();
+    }
+  }
+
+  function onScroll(){
+    if (scrollTicking) return;
+    scrollTicking = true;
+    requestAnimationFrame(function(){
+      scrollTicking = false;
+      updateProgress();
+      if (!dragging && navTarget === null){
+        var idx = nearestIndex();
+        if (idx !== activeIndex) setActive(idx);
+      }
+    });
+  }
+  scroller.addEventListener('scroll', onScroll, { passive: true });
+
+  // wheel: vertical wheel steps one station; horizontal trackpad gestures scroll natively
+  scroller.addEventListener('wheel', function(e){
+    if (e.ctrlKey) return;
+    var ax = Math.abs(e.deltaX), ay = Math.abs(e.deltaY);
+    if (ax > ay * 1.15) return;
+    var body = e.target && e.target.closest ? e.target.closest('.panel-body') : null;
+    if (body && body.scrollHeight > body.clientHeight + 2){
+      var atTop = body.scrollTop <= 0;
+      var atBottom = body.scrollTop + body.clientHeight >= body.scrollHeight - 2;
+      if ((e.deltaY < 0 && !atTop) || (e.deltaY > 0 && !atBottom)) return;
+    }
+    e.preventDefault();
+    var now = performance.now();
+    if (now < wheelLockUntil) return;
+    var unit = e.deltaMode === 1 ? 16 : (e.deltaMode === 2 ? scroller.clientHeight : 1);
+    wheelAcc += e.deltaY * unit;
+    clearTimeout(wheelResetTimer);
+    wheelResetTimer = setTimeout(function(){ wheelAcc = 0; }, 160);
+    if (Math.abs(wheelAcc) >= 36){
+      var dir = wheelAcc > 0 ? 1 : -1;
+      wheelAcc = 0;
+      wheelLockUntil = now + 640;
+      goTo(activeIndex + dir);
+    }
+  }, { passive: false });
+
+  // mouse drag
+  scroller.addEventListener('pointerdown', function(e){
+    if (e.pointerType !== 'mouse' || e.button !== 0) return;
+    if (e.target && e.target.closest && e.target.closest('a,button')) return;
+    dragging = true;
+    dragStartX = e.clientX;
+    dragStartLeft = scroller.scrollLeft;
+    dragMoved = 0;
+    dragPointer = e.pointerId;
+    scroller.classList.add('dragging');
+    try { scroller.setPointerCapture(e.pointerId); } catch (err) {}
+  });
+  scroller.addEventListener('pointermove', function(e){
+    if (!dragging || e.pointerId !== dragPointer) return;
+    var dx = e.clientX - dragStartX;
+    if (Math.abs(dx) > 4) dragMoved = Math.max(dragMoved, Math.abs(dx));
+    scroller.scrollLeft = dragStartLeft - dx;
+  });
+  function endDrag(e){
+    if (!dragging) return;
+    dragging = false;
+    scroller.classList.remove('dragging');
+    if (dragMoved > 8){
+      suppressClick = true;
+      setTimeout(function(){ suppressClick = false; }, 0);
+    }
+    if (e && e.pointerId === dragPointer){
+      try { scroller.releasePointerCapture(e.pointerId); } catch (err) {}
+    }
+    dragPointer = null;
+    var width = scroller.clientWidth || 1;
+    var startIdx = Math.round(dragStartLeft / width);
+    var delta = scroller.scrollLeft - dragStartLeft;
+    if (Math.abs(delta) < 12 || dragMoved < 12){
+      goTo(startIdx);
+      return;
+    }
+    // bias by drag direction so a decisive drag advances even before half a panel
+    var biased = scroller.scrollLeft + (delta > 0 ? 0.28 : -0.28) * width;
+    goTo(clamp(Math.round(biased / width), 0, panels.length - 1));
+  }
+  scroller.addEventListener('pointerup', endDrag);
+  scroller.addEventListener('pointercancel', endDrag);
+  scroller.addEventListener('click', function(e){
+    if (suppressClick){
+      e.preventDefault();
+      e.stopPropagation();
+      suppressClick = false;
+    }
+  }, true);
+
+  // click delegation
+  document.addEventListener('click', function(e){
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var langBtn = t.closest('[data-lang]');
+    if (langBtn){ setLang(langBtn.getAttribute('data-lang')); return; }
+    var go = t.closest('[data-goto]');
+    if (go){ goTo(parseInt(go.getAttribute('data-goto'), 10)); return; }
+    var act = t.closest('[data-action]');
+    if (!act) return;
+    var a = act.getAttribute('data-action');
+    if (a === 'prev') goTo(activeIndex - 1);
+    else if (a === 'next') goTo(activeIndex + 1);
+    else if (a === 'start') goTo(1);
+    else if (a === 'back') goTo(0);
+  });
+
+  // keyboard
+  document.addEventListener('keydown', function(e){
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    var tag = (e.target && e.target.tagName || '').toLowerCase();
+    if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+    if (e.key === 'ArrowRight'){ e.preventDefault(); goTo(activeIndex + 1); }
+    else if (e.key === 'ArrowLeft'){ e.preventDefault(); goTo(activeIndex - 1); }
+    else if (e.key === 'Home'){ e.preventDefault(); goTo(0); }
+    else if (e.key === 'End'){ e.preventDefault(); goTo(panels.length - 1); }
+  });
+
+  // resize: keep current panel centered and refresh scroll cues
+  var resizeTimer = 0;
+  window.addEventListener('resize', function(){
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(function(){ goTo(activeIndex, true); refreshCues(); }, 120);
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
